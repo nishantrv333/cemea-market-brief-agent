@@ -1,0 +1,42 @@
+period_end,period_type,region,metric,q3fy26_release,q4fy26_release,change
+2026-06-30,3M,CEMEA,total_volume_bn,384.0,385.0,1.0
+2026-06-30,3M,CEMEA,payments_volume_bn,253.0,254.0,1.0
+2026-06-30,3M,CEMEA,pv_growth_nominal_pct,14.7,14.9,0.2
+2026-06-30,3M,CEMEA,pv_growth_constant_pct,12.7,12.9,0.2
+2026-06-30,3M,CEMEA,payments_txns_m,8581.0,8634.0,53.0
+2026-06-30,3M,Visa Inc.,total_volume_bn,4659.0,4660.0,1.0
+2026-06-30,3M,Visa Inc.,payments_volume_bn,4007.0,4008.0,1.0
+2026-06-30,3M,Visa Inc.,payments_txns_m,86395.0,86420.0,25.0
+2026-06-30,3M,Visa Inc.,cash_volume_bn,652.0,653.0,1.0
+2026-06-30,3M,Visa Inc.,cash_txns_m,3905.0,3906.0,1.0
+2026-03-31,3M,CEMEA,pv_growth_nominal_pct,15.6,15.2,-0.4
+2026-03-31,3M,CEMEA,pv_growth_constant_pct,13.6,13.3,-0.3
+2026-03-31,3M,CEMEA,payments_txns_m,8043.0,8046.0,3.0
+2026-03-31,3M,CEMEA,cash_txns_m,875.0,876.0,1.0
+2026-03-31,3M,CEMEA,accounts_m,454.0,452.0,-2.0
+2026-03-31,3M,CEMEA,cards_m,483.0,484.0,1.0
+2026-03-31,3M,Visa Inc.,payments_volume_bn,3728.0,3729.0,1.0
+2026-03-31,3M,Visa Inc.,payments_txns_m,79869.0,79878.0,9.0
+2026-03-31,3M,Visa Inc.,cash_txns_m,3801.0,3803.0,2.0
+2026-03-31,3M,Visa Inc.,accounts_m,4532.0,4547.0,15.0
+2026-03-31,3M,Visa Inc.,cards_m,5197.0,5212.0,15.0
+2025-12-31,3M,CEMEA,pv_growth_nominal_pct,17.0,16.7,-0.3
+2025-12-31,3M,CEMEA,pv_growth_constant_pct,16.2,15.9,-0.3
+2025-12-31,3M,CEMEA,payments_txns_m,8305.0,8309.0,4.0
+2025-12-31,3M,CEMEA,cash_txns_m,887.0,888.0,1.0
+2025-12-31,3M,CEMEA,accounts_m,443.0,444.0,1.0
+2025-12-31,3M,CEMEA,cards_m,478.0,479.0,1.0
+2025-12-31,3M,Visa Inc.,payments_volume_bn,3868.0,3869.0,1.0
+2025-12-31,3M,Visa Inc.,pv_growth_nominal_pct,9.8,9.7,-0.1
+2025-12-31,3M,Visa Inc.,cash_volume_bn,658.0,659.0,1.0
+2025-12-31,3M,Visa Inc.,cash_txns_m,4045.0,4046.0,1.0
+2025-12-31,3M,Visa Inc.,accounts_m,4462.0,4484.0,22.0
+2025-12-31,3M,Visa Inc.,cards_m,5124.0,5142.0,18.0
+2025-09-30,3M,CEMEA,pv_growth_nominal_pct,17.1,16.9,-0.2
+2025-09-30,3M,CEMEA,pv_growth_constant_pct,18.0,17.6,-0.4
+2025-09-30,3M,CEMEA,payments_txns_m,7966.0,7969.0,3.0
+2025-09-30,3M,CEMEA,cards_m,461.0,462.0,1.0
+2025-09-30,3M,Visa Inc.,pv_growth_constant_pct,8.9,8.8,-0.1
+2025-09-30,3M,Visa Inc.,payments_txns_m,82163.0,82139.0,-24.0
+2025-09-30,3M,Visa Inc.,accounts_m,4390.0,4403.0,13.0
+2025-09-30,3M,Visa Inc.,cards_m,5020.0,5032.0,12.0

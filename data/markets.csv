@@ -1,0 +1,29 @@
+iso3,market,subregion,aliases
+ARE,United Arab Emirates,Gulf,uae|emirates|dubai|abu dhabi
+SAU,Saudi Arabia,Gulf,ksa|saudi
+KWT,Kuwait,Gulf,
+BHR,Bahrain,Gulf,
+JOR,Jordan,Levant and Iraq,
+IRQ,Iraq,Levant and Iraq,
+LBN,Lebanon,Levant and Iraq,
+EGY,Egypt,North Africa,egypt arab rep|cairo
+MAR,Morocco,North Africa,
+TUN,Tunisia,North Africa,
+DZA,Algeria,North Africa,
+NGA,Nigeria,West and Central Africa,lagos
+GHA,Ghana,West and Central Africa,
+SEN,Senegal,West and Central Africa,
+CIV,Cote d'Ivoire,West and Central Africa,ivory coast|côte d'ivoire|cote divoire
+CMR,Cameroon,West and Central Africa,
+KEN,Kenya,East and Southern Africa,nairobi
+TZA,Tanzania,East and Southern Africa,
+UGA,Uganda,East and Southern Africa,
+ETH,Ethiopia,East and Southern Africa,
+ZMB,Zambia,East and Southern Africa,
+ZAF,South Africa,East and Southern Africa,rsa
+KAZ,Kazakhstan,CIS and Eastern Europe,
+UZB,Uzbekistan,CIS and Eastern Europe,
+UKR,Ukraine,CIS and Eastern Europe,
+GEO,Georgia,CIS and Eastern Europe,
+SRB,Serbia,CIS and Eastern Europe,
+PAK,Pakistan,Pakistan,

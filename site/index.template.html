@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEMEA Market Brief Agent</title>
+<meta name="description" content="One-page payments briefs for 28 CEMEA markets from public data, with an AI agent that never writes a number itself.">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Applied AI prototype · CEMEA payments</div>
+    <h1>CEMEA Market <span>Brief Agent</span></h1>
+    <p>A one-page brief for any of 28 markets before a bank meeting. Ask the data in plain English. The AI reads your question; code computes every number.</p>
+    <div class="cta">
+      <button class="btn on-blue solid" type="button" data-go="brief">See a market brief</button>
+      <button class="btn on-blue" type="button" data-go="ask">Ask a question</button>
+      <button class="btn on-blue" type="button" data-go="compare">Compare markets</button>
+    </div>
+    <div class="fine">Independent portfolio project by Nishant Vatnal · public data only · not affiliated with Visa</div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Views">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" data-tab="brief">Market brief</button>
+    <button class="tab" role="tab" data-tab="ask">Ask the data</button>
+    <button class="tab" role="tab" data-tab="compare">Compare</button>
+    <button class="tab" role="tab" data-tab="region">Region</button>
+    <button class="tab" role="tab" data-tab="how">How it's built</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <!-- BRIEF -->
+  <section class="view" id="view-brief" role="tabpanel">
+    <div class="picker no-print">
+      <div class="pills" id="subregions" aria-label="Filter by sub-region"></div>
+      <div class="pills" id="markets" aria-label="Pick a market"></div>
+    </div>
+    <article class="card" id="brief"></article>
+  </section>
+
+  <!-- ASK -->
+  <section class="view" id="view-ask" role="tabpanel">
+    <div class="view-head"><div><h2>Ask the data</h2><p class="lead">Type a question or tap one. Answers come from the data, never from the AI's memory.</p></div></div>
+    <div class="card">
+      <form class="askbox" id="ask-form" autocomplete="off">
+        <label for="q" class="sr">Your question</label>
+        <input id="q" maxlength="300" placeholder="e.g. Where are phone scams most common?">
+        <button class="btn solid" type="submit" id="ask-btn">Ask</button>
+      </form>
+      <div class="pills mt" id="examples"></div>
+      <div class="status" id="status"></div>
+      <div id="answer"></div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="view" id="view-compare" role="tabpanel">
+    <div class="view-head"><div><h2>Compare markets</h2><p class="lead">Pick a measure. Tap a bar to open that market's brief.</p></div></div>
+    <div class="pills" id="metrics"></div>
+    <details class="mt" id="more"><summary class="small" style="cursor:pointer">All 37 measures</summary><div class="pills mt" id="metrics-all"></div></details>
+    <div class="card mt">
+      <h3 id="cmp-title"></h3>
+      <div class="toolbar">
+        <span class="small" id="cmp-sub"></span>
+        <label class="switch" id="moe-switch"><input type="checkbox" id="moe"> Show survey margin (±)</label>
+      </div>
+      <div id="weights"></div>
+      <div class="chart" id="cmp-chart"></div>
+      <p class="small" id="cmp-missing"></p>
+      <details class="tv"><summary>Table view</summary><div id="cmp-table"></div></details>
+    </div>
+  </section>
+
+  <!-- REGION -->
+  <section class="view" id="view-region" role="tabpanel">
+    <div class="view-head"><div><h2>The CEMEA region</h2><p class="lead">Visa's published figures for the region as a whole (not split by country).</p></div></div>
+    <div class="grid g4" id="tiles"></div>
+    <div class="grid g-3-2 mt">
+      <div class="card">
+        <h3>Payments volume growth by quarter</h3>
+        <div class="legend"><span><i style="background:var(--s1)"></i>CEMEA</span><span><i style="background:var(--s2)"></i>Visa overall</span></div>
+        <div class="chart" id="q-chart"></div>
+        <details class="tv"><summary>Table view</summary><div id="q-table"></div></details>
+      </div>
+      <div class="card">
+        <h3>Growth by Visa region, FY26</h3>
+        <div class="chart" id="r-chart"></div>
+        <details class="tv"><summary>Table view</summary><div id="r-table"></div></details>
+      </div>
+    </div>
+    <p class="sources" id="region-source"></p>
+  </section>
+
+  <!-- HOW -->
+  <section class="view" id="view-how" role="tabpanel">
+    <div class="view-head"><div><h2>How it's built</h2><p class="lead">Run like a short Pod engagement. Every step has a write-up in the repo.</p></div></div>
+    <div class="steps" id="steps"></div>
+    <div class="grid g2 mt">
+      <div class="card"><h3>Does the AI pick the right data?</h3><div id="evals"></div></div>
+      <div class="card"><h3>Data checks on every build</h3><div class="checks" id="checks"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" id="footer"></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script>window.__DATA__ = /*__DATA__*/null;</script>
+<script>/*__AGENT_CORE__*/</script>
+<script>/*__CHARTS__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

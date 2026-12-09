@@ -1,0 +1,108 @@
+"""Metric catalogue: the only metrics the agent is allowed to talk about.
+
+Every metric the dashboard, the briefs and the Ask box use is listed here,
+with its source indicator and the words people use for it. The browser gets a
+copy of this list and refuses any plan that names a metric outside it.
+"""
+
+FINDEX = "World Bank Global Findex 2025 (survey of adults aged 15+)"
+
+# id: (label, unit, Findex indicator or formula, group, synonyms)
+MARKET_METRICS = {
+    "account": ("Account ownership", "% of adults", "account.t.d", "Access",
+                ["account", "accounts", "account ownership", "banked", "financial inclusion", "have an account"]),
+    "unbanked": ("Adults without an account", "% of adults", "100 - account.t.d", "Access",
+                 ["unbanked", "no account", "without an account"]),
+    "bank_account": ("Bank or financial institution account", "% of adults", "fiaccount.t.d", "Access",
+                     ["bank account", "financial institution account"]),
+    "mobile_money": ("Mobile money account", "% of adults", "mobileaccount.t.d", "Access",
+                     ["mobile money", "m-pesa", "wallet", "mobile wallet"]),
+    "digital_account": ("Digitally enabled account", "% of adults", "dig.acc", "Access",
+                        ["digitally enabled account", "digital account"]),
+    "debit_card": ("Owns a debit card", "% of adults", "fin2.t.d", "Cards",
+                   ["debit card", "debit cards", "debit"]),
+    "credit_card": ("Owns a credit card", "% of adults", "fin10", "Cards",
+                    ["credit card", "credit cards"]),
+    "used_credit_card": ("Used a credit card", "% of adults", "fin22g", "Cards",
+                         ["used a credit card", "credit card use", "credit card usage"]),
+    "digital_payment": ("Made or received a digital payment", "% of adults", "g20.any", "Usage",
+                        ["digital payment", "digital payments", "made or received a digital payment"]),
+    "made_digital_payment": ("Made a digital payment", "% of adults", "g20.made", "Usage",
+                             ["made a digital payment", "sent a digital payment"]),
+    "merchant_payment": ("Made a digital merchant payment", "% of adults", "merchant.pay", "Usage",
+                         ["merchant payment", "merchant payments", "digital merchant payment", "pay merchants", "paid a merchant digitally"]),
+    "instore_card_phone": ("Paid in store with a card or phone", "% of adults", "fin25e2", "Usage",
+                           ["in store", "in-store", "pos", "point of sale", "tap", "contactless", "paid in store"]),
+    "online_digital_payment": ("Paid digitally for an online purchase", "% of adults", "fin27a", "Usage",
+                               ["online purchase", "e-commerce", "ecommerce", "online payment", "paid online"]),
+    "cash_on_delivery": ("Paid cash on delivery for an online purchase", "% of adults", "fin27b", "Cash",
+                         ["cash on delivery", "cod"]),
+    "cod_share": ("Cash on delivery as a share of online payers (approx.)", "% of online payers", "fin27b / (fin27a + fin27b)", "Cash",
+                  ["cash on delivery share", "cod share"]),
+    "bills_online": ("Paid bills by phone or internet", "% of adults", "fin26a", "Usage",
+                     ["bills", "bill payment", "pay bills", "utility bills online"]),
+    "wages": ("Received wages", "% of adults", "fin32", "Wages",
+              ["received wages", "wage earners"]),
+    "wages_into_account": ("Received wages into an account", "% of adults", "fin32.acc", "Wages",
+                           ["wages into an account", "salary into account", "payroll into account", "paid into an account"]),
+    "wage_gap": ("Wage earners not paid into an account", "% of adults", "fin32 - fin32.acc", "Wages",
+                 ["wage gap", "paid in cash wages", "wages in cash", "payroll gap", "cash wages"]),
+    "activation_gap": ("Account holders not paying merchants digitally", "points (% of adults)", "account.t.d - merchant.pay", "Headroom",
+                       ["activation gap", "dormant accounts", "accounts not used", "inactive accounts"]),
+    "wallet_card_gap": ("Mobile money minus debit card ownership", "points (% of adults)", "mobileaccount.t.d - fin2.t.d", "Headroom",
+                        ["wallet card gap", "mobile money vs debit card"]),
+    "credit_gap": ("Debit minus credit card ownership", "points (% of adults)", "fin2.t.d - fin10", "Headroom",
+                   ["credit gap"]),
+    "cash_habit": ("Pays cash in store out of habit", "% of adults", "fin25e4d", "Cash",
+                   ["cash habit", "habit", "used to paying cash", "cash by habit", "prefer cash"]),
+    "cash_only_merchant": ("Pays cash because the merchant only takes cash", "% of adults", "fin25e4a", "Cash",
+                           ["merchant only accepts cash", "cash only merchants", "acceptance", "merchant acceptance"]),
+    "cash_cheaper": ("Pays cash because card or phone costs more", "% of adults", "fin25e4b", "Cash",
+                     ["cheaper in cash", "card fees", "surcharge"]),
+    "distrust_digital": ("Pays cash because they don't trust card or phone payments", "% of adults", "fin25e4c", "Trust and risk",
+                         ["distrust", "don't trust", "trust in digital payments", "lack of trust"]),
+    "phone": ("Owns a mobile phone", "% of adults", "con1", "Readiness",
+              ["mobile phone", "phone ownership"]),
+    "smartphone": ("Main phone is a smartphone", "% of adults", "con9a", "Readiness",
+                   ["smartphone", "smartphones"]),
+    "phone_locked": ("Phone has a lock (PIN, password or fingerprint)", "% of adults", "con18", "Trust and risk",
+                     ["phone lock", "pin protected", "password protected phone"]),
+    "scam_contact": ("Got a call or SMS from a stranger asking for money", "% of adults", "con21", "Trust and risk",
+                     ["scam", "scams", "fraud", "fraud exposure", "scam calls", "scam sms", "social engineering"]),
+    "scam_paid": ("Sent money to someone who asked by phone or SMS", "% of adults", "con22", "Trust and risk",
+                  ["scam victims", "sent money to a scammer", "lost money to scam"]),
+    "account_change": ("Change in account ownership since the previous wave", "points", "account.t.d (latest - previous wave)", "Trend",
+                       ["account growth", "change in account ownership", "account ownership change"]),
+    "merchant_payment_change": ("Change in digital merchant payments since the previous wave", "points", "merchant.pay (latest - previous wave)", "Trend",
+                                ["merchant payment growth", "change in merchant payments"]),
+    "digital_payment_change": ("Change in digital payments since the previous wave", "points", "g20.any (latest - previous wave)", "Trend",
+                               ["digital payment growth", "change in digital payments"]),
+    "headroom_score": ("Headroom score", "0-100 index", "mean percentile of activation_gap, cash_habit, wage_gap", "Scores",
+                       ["headroom", "opportunity", "opportunity score", "most opportunity", "biggest opportunity", "potential"]),
+    "readiness_score": ("Digital readiness score", "0-100 index", "mean percentile of smartphone, digital_account, made_digital_payment", "Scores",
+                        ["readiness", "digital readiness", "ready"]),
+    "risk_score": ("Fraud and trust exposure score", "0-100 index", "mean percentile of scam_contact, scam_paid, distrust_digital, 100 - phone_locked", "Scores",
+                   ["risk", "risk score", "fraud risk", "exposure", "trust risk"]),
+}
+
+SCORE_COMPONENTS = {
+    "headroom_score": [("activation_gap", 1), ("cash_habit", 1), ("wage_gap", 1)],
+    "readiness_score": [("smartphone", 1), ("digital_account", 1), ("made_digital_payment", 1)],
+    "risk_score": [("scam_contact", 1), ("scam_paid", 1), ("distrust_digital", 1), ("phone_locked", -1)],
+}
+
+VISA_SOURCE = "Visa Inc. Operational Performance Data (quarterly, public)"
+
+# Region-level metrics from Visa's public releases. Never attributed to a country.
+REGION_METRICS = {
+    "pv_bn": ("CEMEA payments volume", "US$ billions", ["payments volume", "volume", "spend", "how big"]),
+    "pv_growth_constant_pct": ("CEMEA payments volume growth (constant USD)", "% year on year",
+                               ["growth", "growing", "payments volume growth", "how fast"]),
+    "pv_growth_nominal_pct": ("CEMEA payments volume growth (nominal USD)", "% year on year",
+                              ["nominal growth"]),
+    "share_of_visa_pv_pct": ("CEMEA share of Visa payments volume", "% of Visa", ["share of visa", "share of global"]),
+    "cash_share_pct": ("Cash share of CEMEA Visa volume", "% of total volume", ["cash share", "cash withdrawals", "atm"]),
+    "avg_ticket_usd": ("Average CEMEA payment", "US$ per transaction", ["average ticket", "average transaction", "ticket size"]),
+    "payments_txns_m": ("CEMEA payments transactions", "millions", ["transactions", "transaction count"]),
+    "cards_m": ("Visa cards in CEMEA", "millions", ["cards in circulation", "number of cards"]),
+}

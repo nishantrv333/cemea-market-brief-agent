@@ -1,0 +1,11 @@
+name = "cemea-brief-planner"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# The GitHub Pages origin that may call this worker (comma-separated for more than one).
+ALLOWED_ORIGINS = "https://nishantrv333.github.io"
+# Any Groq chat model that supports JSON mode. llama-3.3-70b-versatile was retired by Groq in Aug 2026.
+MODEL = "openai/gpt-oss-120b"
+
+# Secret, set once with:  npx wrangler secret put GROQ_API_KEY

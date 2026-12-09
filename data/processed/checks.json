@@ -1,0 +1,80 @@
+[
+  {
+    "id": "F1",
+    "name": "Every Findex value is a percentage between 0 and 100",
+    "status": "pass",
+    "detail": "984 values checked; 0 outside 0-100."
+  },
+  {
+    "id": "F2",
+    "name": "Subset rules hold (for example merchant payers <= digital payers)",
+    "status": "pass",
+    "detail": "7 rules checked on every market's latest wave."
+  },
+  {
+    "id": "F3",
+    "name": "Implausible zeros are treated as missing",
+    "status": "flag",
+    "detail": "Bahrain: DQ1: credit card ownership reported as 0% beside 50%+ debit card ownership, treated as missing; Kuwait: DQ1: credit card ownership reported as 0% beside 50%+ debit card ownership, treated as missing"
+  },
+  {
+    "id": "F4",
+    "name": "Every market has a 2024 survey wave",
+    "status": "flag",
+    "detail": "United Arab Emirates: latest wave is 2021, so its brief is labelled as older data"
+  },
+  {
+    "id": "F5",
+    "name": "Markets have most indicators in their latest wave",
+    "status": "flag",
+    "detail": "Algeria: 14 of 26 indicators in 2024; Kuwait: 6 of 26 indicators in 2024; Ukraine: 14 of 26 indicators in 2024; Bahrain: 6 of 26 indicators in 2024. Missing metrics show as 'not surveyed', never as zero."
+  },
+  {
+    "id": "F6",
+    "name": "Indicators without a published definition are not used",
+    "status": "flag",
+    "detail": "fin13e ('Asked for mobile money PIN or password') has no definition in the World Bank catalogue, so it is kept in the raw file but left out of every metric and score."
+  },
+  {
+    "id": "V1",
+    "name": "Total volume = payments volume + cash volume (to rounding)",
+    "status": "pass",
+    "detail": "34 rows checked; largest gap $1bn (figures are rounded to $1bn)."
+  },
+  {
+    "id": "V2",
+    "name": "Regions add up to the Visa Inc. total",
+    "status": "pass",
+    "detail": "12M to 2026-09-30: regions sum to 15,686 vs Visa Inc. 15,685 (0.01% apart); 3M to 2026-09-30: regions sum to 4,080 vs Visa Inc. 4,080 (0.00% apart)"
+  },
+  {
+    "id": "V3",
+    "name": "Reported CEMEA growth matches growth recomputed from the volumes (within 1 point)",
+    "status": "pass",
+    "detail": "quarter to 2026-09-30: recomputed 14.3% vs reported 14.5%; quarter to 2026-06-30: recomputed 14.9% vs reported 14.9%. Small gaps come from Visa rounding volumes to $1bn."
+  },
+  {
+    "id": "V4",
+    "name": "Four quarters add up to the fiscal-year total",
+    "status": "pass",
+    "detail": "FY26 CEMEA payments volume $1,021bn; four quarters sum to $1,021bn (0.00% apart)."
+  },
+  {
+    "id": "V5",
+    "name": "Restatements between Visa releases are logged",
+    "status": "flag",
+    "detail": "41 figures changed between the Q3 FY26 and Q4 FY26 releases for the same quarters. The dashboard always uses the latest release; the full list is in data/processed/visa_revisions.csv."
+  },
+  {
+    "id": "S1",
+    "name": "Saudi monthly series has no missing months",
+    "status": "pass",
+    "detail": "25 months from Jul 2024 to Jul 2026."
+  },
+  {
+    "id": "S2",
+    "name": "Contactless sales never exceed total point-of-sale sales",
+    "status": "pass",
+    "detail": "Contactless share of POS sales ranges 94% to 95%."
+  }
+]

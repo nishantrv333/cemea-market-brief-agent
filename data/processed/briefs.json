@@ -1,0 +1,4284 @@
+{
+  "DZA": {
+    "iso3": "DZA",
+    "market": "Algeria",
+    "subregion": "North Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 35.29,
+        "moe": 3.0,
+        "subregion_median": 40.48,
+        "panel_median": 67.98,
+        "change": -8.81,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 7.0,
+        "moe": 1.6,
+        "subregion_median": 6.12,
+        "panel_median": 19.2,
+        "change": 1.67,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 22.2,
+        "moe": 2.6,
+        "subregion_median": 26.46,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 5.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 64.71,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 59.52
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 28.29,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 33.87
+      }
+    ],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "65% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "28 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": null,
+        "title": "Start from the bank's data",
+        "evidence": "Findex has only 22 of 37 measures for Algeria.",
+        "ask": "Can you share card activity by segment (active vs dormant cards, cash share) before we meet?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": {
+        "value": 45,
+        "rank": 16,
+        "n": 25,
+        "rank_min": 9,
+        "rank_max": 21,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Algeria alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "BHR": {
+    "iso3": "BHR",
+    "market": "Bahrain",
+    "subregion": "Gulf",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [
+      "Only 6 of 37 measures reported; gaps show as 'not surveyed'."
+    ],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 82.32,
+        "moe": 2.4,
+        "subregion_median": 80.58,
+        "panel_median": 67.98,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": null,
+        "moe": null,
+        "subregion_median": 64.16,
+        "panel_median": 19.2,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 80.14,
+        "moe": 2.5,
+        "subregion_median": 73.27,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 24.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": null
+      }
+    ],
+    "opportunities": [],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": null,
+        "title": "Start from the bank's data",
+        "evidence": "Findex has only 6 of 37 measures for Bahrain.",
+        "ask": "Can you share card activity by segment (active vs dormant cards, cash share) before we meet?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": null,
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Bahrain alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "CMR": {
+    "iso3": "CMR",
+    "market": "Cameroon",
+    "subregion": "West and Central Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 60.87,
+        "moe": 3.0,
+        "subregion_median": 63.26,
+        "panel_median": 67.98,
+        "change": 9.22,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 20.31,
+        "moe": 2.5,
+        "subregion_median": 27.27,
+        "panel_median": 19.2,
+        "change": 11.42,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 7.82,
+        "moe": 1.7,
+        "subregion_median": 14.78,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 55.07,
+        "moe": 3.1,
+        "subregion_median": 55.07,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 35.64,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.64
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 40.57,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 40.57
+      },
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 5.07,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 4.54
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 11.95,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 7.84
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 23.49,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 23.49
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 2.05,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.17
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 2.53,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 3.36
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 44.34,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 44.34
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "wallet_card_gap",
+        "title": "Link wallets to cards",
+        "evidence": "55% have mobile money; 8% own a debit card.",
+        "ask": "How many of your wallet customers have a card credential for online and shop payments?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "36% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "41 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 73,
+        "rank": 5,
+        "n": 22,
+        "rank_min": 3,
+        "rank_max": 7,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 50,
+        "rank": 12,
+        "n": 25,
+        "rank_min": 7,
+        "rank_max": 18,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 68,
+        "rank": 7,
+        "n": 19,
+        "rank_min": 5,
+        "rank_max": 9,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Cameroon alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "CIV": {
+    "iso3": "CIV",
+    "market": "Cote d'Ivoire",
+    "subregion": "West and Central Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 57.57,
+        "moe": 3.1,
+        "subregion_median": 63.26,
+        "panel_median": 67.98,
+        "change": 6.81,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 9.16,
+        "moe": 1.8,
+        "subregion_median": 27.27,
+        "panel_median": 19.2,
+        "change": 3.36,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 6.99,
+        "moe": 1.6,
+        "subregion_median": 14.78,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 53.38,
+        "moe": 3.1,
+        "subregion_median": 55.07,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 14.07,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 6.53
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 42.72,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.64
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 48.41,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 40.57
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 42.43,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 36.74
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 12.87,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 23.49
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 2.17,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.17
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 2.19,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 3.36
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 40.58,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 44.34
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "14% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "43% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "48 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 74,
+        "rank": 4,
+        "n": 22,
+        "rank_min": 3,
+        "rank_max": 9,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 48,
+        "rank": 13,
+        "n": 25,
+        "rank_min": 8,
+        "rank_max": 19,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 67,
+        "rank": 8,
+        "n": 19,
+        "rank_min": 4,
+        "rank_max": 10,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Cote d'Ivoire alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "EGY": {
+    "iso3": "EGY",
+    "market": "Egypt",
+    "subregion": "North Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 43.11,
+        "moe": 3.1,
+        "subregion_median": 40.48,
+        "panel_median": 67.98,
+        "change": 15.67,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 5.23,
+        "moe": 1.4,
+        "subregion_median": 6.12,
+        "panel_median": 19.2,
+        "change": 1.72,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 32.59,
+        "moe": 2.9,
+        "subregion_median": 26.46,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 15.61,
+        "moe": 2.2,
+        "subregion_median": 5.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 26.78,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 11.78
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 10.6,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 5.85
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 56.89,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 59.52
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 27.9,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 24.38
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 11.87,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 6.93
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.27,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 0.27
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 0.15,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.21
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 47.02,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 55.21
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "27% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "11% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "57% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 79,
+        "rank": 3,
+        "n": 22,
+        "rank_min": 1,
+        "rank_max": 8,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 33,
+        "rank": 21,
+        "n": 25,
+        "rank_min": 16,
+        "rank_max": 21,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 30,
+        "rank": 14,
+        "n": 19,
+        "rank_min": 10,
+        "rank_max": 18,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Egypt alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "ETH": {
+    "iso3": "ETH",
+    "market": "Ethiopia",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 48.83,
+        "moe": 3.1,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": 2.35,
+        "prev_year": 2022
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 5.91,
+        "moe": 1.5,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": 3.39,
+        "prev_year": 2022
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 12.8,
+        "moe": 2.1,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2022
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 9.45,
+        "moe": 1.8,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2022
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 13.24,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 5.58
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 42.92,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 51.17,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 27.24
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 23.97,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 3.26,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.61,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 0.66,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 24.04,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "13% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "43 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "51% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 48,
+        "rank": 12,
+        "n": 22,
+        "rank_min": 7,
+        "rank_max": 19,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 14,
+        "rank": 25,
+        "n": 25,
+        "rank_min": 19,
+        "rank_max": 25,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 39,
+        "rank": 12,
+        "n": 19,
+        "rank_min": 3,
+        "rank_max": 18,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Ethiopia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "GEO": {
+    "iso3": "GEO",
+    "market": "Georgia",
+    "subregion": "CIS and Eastern Europe",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 78.82,
+        "moe": 2.5,
+        "subregion_median": 83.25,
+        "panel_median": 67.98,
+        "change": 8.32,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 47.59,
+        "moe": 3.1,
+        "subregion_median": 53.78,
+        "panel_median": 19.2,
+        "change": 16.5,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 64.46,
+        "moe": 3.0,
+        "subregion_median": 67.74,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 48.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 9.66,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 9.66
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 24.67,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 16.57
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 9.55,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 8.03
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 31.24,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 21.57
+      }
+    ],
+    "risks": [
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 0.46,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 0.94
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "64% own a debit card; 16% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "25% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "10% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 48,
+        "rank": 12,
+        "n": 22,
+        "rank_min": 11,
+        "rank_max": 18,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 63,
+        "rank": 8,
+        "n": 25,
+        "rank_min": 2,
+        "rank_max": 12,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Georgia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "GHA": {
+    "iso3": "GHA",
+    "market": "Ghana",
+    "subregion": "West and Central Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 81.24,
+        "moe": 2.4,
+        "subregion_median": 63.26,
+        "panel_median": 67.98,
+        "change": 13.01,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 27.27,
+        "moe": 2.8,
+        "subregion_median": 27.27,
+        "panel_median": 19.2,
+        "change": 12.4,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 14.78,
+        "moe": 2.2,
+        "subregion_median": 14.78,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 78.28,
+        "moe": 2.6,
+        "subregion_median": 55.07,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 53.98,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 40.57
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 43.47,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.64
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 6.53,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 6.53
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 38.72,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 23.49
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 6.3,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.17
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 3.36,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 3.36
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 44.82,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 44.34
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "wallet_card_gap",
+        "title": "Link wallets to cards",
+        "evidence": "78% have mobile money; 15% own a debit card.",
+        "ask": "How many of your wallet customers have a card credential for online and shop payments?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "54 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "43% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 68,
+        "rank": 7,
+        "n": 22,
+        "rank_min": 3,
+        "rank_max": 15,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 74,
+        "rank": 5,
+        "n": 25,
+        "rank_min": 2,
+        "rank_max": 12,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 82,
+        "rank": 1,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 9,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Ghana alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "IRQ": {
+    "iso3": "IRQ",
+    "market": "Iraq",
+    "subregion": "Levant and Iraq",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 30.16,
+        "moe": 2.8,
+        "subregion_median": 30.16,
+        "panel_median": 67.98,
+        "change": 11.6,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 10.53,
+        "moe": 1.9,
+        "subregion_median": 10.53,
+        "panel_median": 19.2,
+        "change": 4.42,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 23.82,
+        "moe": 2.6,
+        "subregion_median": 23.82,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 11.86,
+        "moe": 2.0,
+        "subregion_median": 11.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 21.98,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 20.34
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 69.84,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 69.84
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 8.68,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 3.06
+      },
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 7.68,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 7.68
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 7.17,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 8.01
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.74,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 1.06
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 0.33,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 63.1,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 67.1
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "22% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "70% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "cod_share",
+        "title": "Replace cash on delivery",
+        "evidence": "8% paid cash on delivery online; 6% paid digitally.",
+        "ask": "Which online merchants would move to card or pay-by-link checkout?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 43,
+        "rank": 16,
+        "n": 22,
+        "rank_min": 3,
+        "rank_max": 20,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 36,
+        "rank": 20,
+        "n": 25,
+        "rank_min": 11,
+        "rank_max": 20,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 23,
+        "rank": 18,
+        "n": 19,
+        "rank_min": 14,
+        "rank_max": 19,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Iraq alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "JOR": {
+    "iso3": "JOR",
+    "market": "Jordan",
+    "subregion": "Levant and Iraq",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 46.46,
+        "moe": 3.1,
+        "subregion_median": 30.16,
+        "panel_median": 67.98,
+        "change": -0.66,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 12.53,
+        "moe": 2.1,
+        "subregion_median": 10.53,
+        "panel_median": 19.2,
+        "change": 0.6,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 29.95,
+        "moe": 2.8,
+        "subregion_median": 23.82,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 20.56,
+        "moe": 2.5,
+        "subregion_median": 11.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 10.91,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 7.68
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 53.54,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 69.84
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 14.65,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 20.34
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 27.48,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 9.57
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 17.51,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 8.01
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 1.06,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 1.06
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.41,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 68.7,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 67.1
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cod_share",
+        "title": "Replace cash on delivery",
+        "evidence": "11% paid cash on delivery online; 4% paid digitally.",
+        "ask": "Which online merchants would move to card or pay-by-link checkout?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "54% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "15% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 60,
+        "rank": 8,
+        "n": 22,
+        "rank_min": 5,
+        "rank_max": 11,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 46,
+        "rank": 14,
+        "n": 25,
+        "rank_min": 7,
+        "rank_max": 17,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 35,
+        "rank": 13,
+        "n": 19,
+        "rank_min": 9,
+        "rank_max": 19,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Jordan alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "KAZ": {
+    "iso3": "KAZ",
+    "market": "Kazakhstan",
+    "subregion": "CIS and Eastern Europe",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 87.05,
+        "moe": 2.1,
+        "subregion_median": 83.25,
+        "panel_median": 67.98,
+        "change": 5.94,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 70.05,
+        "moe": 2.8,
+        "subregion_median": 53.78,
+        "panel_median": 19.2,
+        "change": 12.79,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 67.74,
+        "moe": 2.9,
+        "subregion_median": 67.74,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 48.86,
+        "moe": 3.1,
+        "subregion_median": 48.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 6.51,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 8.03
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 17.0,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 21.57
+      }
+    ],
+    "risks": [
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.43,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 0.94
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "68% own a debit card; 26% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "7% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "17 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 14,
+        "rank": 22,
+        "n": 22,
+        "rank_min": 21,
+        "rank_max": 22,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 83,
+        "rank": 3,
+        "n": 25,
+        "rank_min": 1,
+        "rank_max": 4,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Kazakhstan alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "KEN": {
+    "iso3": "KEN",
+    "market": "Kenya",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 90.12,
+        "moe": 1.8,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": 10.92,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 55.76,
+        "moe": 3.1,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": 18.94,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 19.51,
+        "moe": 2.5,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 87.5,
+        "moe": 2.0,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 8.57,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 2.39
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 28.13,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 34.36,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 49.2,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 3.16,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.77,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 64.11,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "wallet_card_gap",
+        "title": "Link wallets to cards",
+        "evidence": "87% have mobile money; 20% own a debit card.",
+        "ask": "GlobalPay already exists. How many of your wallet customers use a card credential today, and what stops the rest?",
+        "context": {
+          "owner": "Visa",
+          "date": "2022-06",
+          "fact": "Safaricom and Visa launched M-PESA GlobalPay, a Visa virtual card linked to the M-PESA wallet.",
+          "source": "Safaricom press release",
+          "url": "https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-and-visa-launch-m-pesa-globalpay-visa-virtual-card"
+        }
+      },
+      {
+        "metric": "scam_contact",
+        "title": "Lead with security",
+        "evidence": "49% got a scam call or SMS last year.",
+        "ask": "How do you handle scam-driven disputes, and what would make customers feel safe paying digitally?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "28% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      }
+    ],
+    "context": [
+      {
+        "owner": "Visa",
+        "date": "2022-06",
+        "fact": "Safaricom and Visa launched M-PESA GlobalPay, a Visa virtual card linked to the M-PESA wallet.",
+        "source": "Safaricom press release",
+        "url": "https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-and-visa-launch-m-pesa-globalpay-visa-virtual-card"
+      }
+    ],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 49,
+        "rank": 11,
+        "n": 22,
+        "rank_min": 8,
+        "rank_max": 19,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 79,
+        "rank": 4,
+        "n": 25,
+        "rank_min": 1,
+        "rank_max": 8,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 63,
+        "rank": 9,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 16,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Kenya alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "KWT": {
+    "iso3": "KWT",
+    "market": "Kuwait",
+    "subregion": "Gulf",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [
+      "Only 6 of 37 measures reported; gaps show as 'not surveyed'."
+    ],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 74.46,
+        "moe": 2.7,
+        "subregion_median": 80.58,
+        "panel_median": 67.98,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": null,
+        "moe": null,
+        "subregion_median": 64.16,
+        "panel_median": 19.2,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 70.59,
+        "moe": 2.8,
+        "subregion_median": 73.27,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 24.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": null
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 25.54,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 19.42
+      }
+    ],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": null,
+        "title": "Start from the bank's data",
+        "evidence": "Findex has only 6 of 37 measures for Kuwait.",
+        "ask": "Can you share card activity by segment (active vs dormant cards, cash share) before we meet?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": null,
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Kuwait alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "LBN": {
+    "iso3": "LBN",
+    "market": "Lebanon",
+    "subregion": "Levant and Iraq",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 23.04,
+        "moe": 2.6,
+        "subregion_median": 30.16,
+        "panel_median": 67.98,
+        "change": 2.34,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 4.11,
+        "moe": 1.2,
+        "subregion_median": 10.53,
+        "panel_median": 19.2,
+        "change": 1.28,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 13.37,
+        "moe": 2.1,
+        "subregion_median": 23.82,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 2.72,
+        "moe": 1.0,
+        "subregion_median": 11.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 76.96,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 69.84
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 20.34,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 20.34
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 8.01,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 8.01
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 1.35,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 1.06
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.16,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 67.1,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 67.1
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "77% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "20% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "19 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 39,
+        "rank": 18,
+        "n": 22,
+        "rank_min": 6,
+        "rank_max": 21,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 37,
+        "rank": 18,
+        "n": 25,
+        "rank_min": 3,
+        "rank_max": 22,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 29,
+        "rank": 15,
+        "n": 19,
+        "rank_min": 12,
+        "rank_max": 19,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Lebanon alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "MAR": {
+    "iso3": "MAR",
+    "market": "Morocco",
+    "subregion": "North Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 44.39,
+        "moe": 3.1,
+        "subregion_median": 40.48,
+        "panel_median": 67.98,
+        "change": 0.01,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 9.58,
+        "moe": 1.8,
+        "subregion_median": 6.12,
+        "panel_median": 19.2,
+        "change": -0.41,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 27.23,
+        "moe": 2.8,
+        "subregion_median": 26.46,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 5.88,
+        "moe": 1.5,
+        "subregion_median": 5.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 55.61,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 59.52
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 11.78,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 11.78
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 34.8,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 33.87
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 5.85,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 5.85
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 6.93,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 6.93
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.37,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 0.27
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.21,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.21
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 57.11,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 55.21
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "56% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "27% own a debit card; 1% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "12% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 51,
+        "rank": 10,
+        "n": 22,
+        "rank_min": 7,
+        "rank_max": 15,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 27,
+        "rank": 22,
+        "n": 25,
+        "rank_min": 14,
+        "rank_max": 23,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 28,
+        "rank": 16,
+        "n": 19,
+        "rank_min": 13,
+        "rank_max": 17,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Morocco alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "NGA": {
+    "iso3": "NGA",
+    "market": "Nigeria",
+    "subregion": "West and Central Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 63.26,
+        "moe": 3.0,
+        "subregion_median": 63.26,
+        "panel_median": 67.98,
+        "change": 17.94,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 28.39,
+        "moe": 2.8,
+        "subregion_median": 27.27,
+        "panel_median": 19.2,
+        "change": 19.29,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 48.33,
+        "moe": 3.1,
+        "subregion_median": 14.78,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 32.79,
+        "moe": 2.9,
+        "subregion_median": 55.07,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 34.87,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 40.57
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 6.05,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 6.53
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 36.74,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 36.74
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 12.37,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 23.49
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 1.99,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.17
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 4.6,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 3.36
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 32.96,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 44.34
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "48% own a debit card; 3% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "35 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "6% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 41,
+        "rank": 17,
+        "n": 22,
+        "rank_min": 12,
+        "rank_max": 21,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 37,
+        "rank": 18,
+        "n": 25,
+        "rank_min": 13,
+        "rank_max": 22,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 74,
+        "rank": 5,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 9,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Nigeria alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "PAK": {
+    "iso3": "PAK",
+    "market": "Pakistan",
+    "subregion": "Pakistan",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 27.3,
+        "moe": 2.8,
+        "subregion_median": 27.3,
+        "panel_median": 67.98,
+        "change": 6.32,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 4.27,
+        "moe": 1.3,
+        "subregion_median": 4.27,
+        "panel_median": 19.2,
+        "change": 3.19,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 10.56,
+        "moe": 1.9,
+        "subregion_median": 10.56,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 18.36,
+        "moe": 2.4,
+        "subregion_median": 18.36,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 72.7,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 72.7
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 18.83,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 18.83
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 9.33,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 9.33
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 11.81,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 11.81
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 1.26,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 1.26
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.51,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.51
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 29.22,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 29.22
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "73% of adults have no account.",
+        "ask": "Where does your bank fit next to easypaisa's push on cards, and which segments are you best placed to win?",
+        "context": {
+          "owner": "Visa",
+          "date": "2026-01",
+          "fact": "Visa and easypaisa Digital Bank signed a partnership to grow Visa debit and credit card issuance and usage.",
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/1966840"
+        }
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "19% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "9% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      }
+    ],
+    "context": [
+      {
+        "owner": "Visa",
+        "date": "2023-01",
+        "fact": "Easypaisa launched a Visa debit card linked to the Easypaisa wallet.",
+        "source": "Dawn",
+        "url": "https://www.dawn.com/news/1732028"
+      },
+      {
+        "owner": "Visa",
+        "date": "2026-01",
+        "fact": "Visa and easypaisa Digital Bank signed a partnership to grow Visa debit and credit card issuance and usage.",
+        "source": "Dawn",
+        "url": "https://www.dawn.com/news/1966840"
+      }
+    ],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 46,
+        "rank": 15,
+        "n": 22,
+        "rank_min": 5,
+        "rank_max": 18,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 26,
+        "rank": 23,
+        "n": 25,
+        "rank_min": 16,
+        "rank_max": 24,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 56,
+        "rank": 10,
+        "n": 19,
+        "rank_min": 3,
+        "rank_max": 12,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Pakistan alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "SAU": {
+    "iso3": "SAU",
+    "market": "Saudi Arabia",
+    "subregion": "Gulf",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 78.84,
+        "moe": 2.5,
+        "subregion_median": 80.58,
+        "panel_median": 67.98,
+        "change": 4.52,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 64.16,
+        "moe": 3.0,
+        "subregion_median": 64.16,
+        "panel_median": 19.2,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 75.95,
+        "moe": 2.6,
+        "subregion_median": 73.27,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 36.5,
+        "moe": 3.0,
+        "subregion_median": 24.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 11.38,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 5.69
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 14.68,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 14.68
+      }
+    ],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": "phone_wallets",
+        "title": "Win the phone wallet",
+        "evidence": "Phones made 57% of contactless shop sales in July 2026 (SAMA).",
+        "ask": "How many of your cards are in phone wallets, and what's your share of wallet spend?",
+        "context": null
+      },
+      {
+        "metric": "mada_ecom",
+        "title": "Grow online spend",
+        "evidence": "mada e-commerce sales grew 26% year on year in July 2026 (SAMA).",
+        "ask": "Which online categories are growing fastest for your cardholders, and where do you lose the payment?",
+        "context": null
+      },
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "76% own a debit card; 30% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": {
+      "month": "2026-07",
+      "month_label": "July 2026",
+      "cash_share": 30.7,
+      "cash_share_prev_year": 34.0,
+      "mobile_share_of_contactless": 57.0,
+      "mada_ecom_sar_bn": 37.6,
+      "mada_ecom_yoy": 26.0,
+      "pos_sales_sar_bn": 62.9,
+      "atm_sar_bn": 44.5,
+      "pos_terminals_m": 2.48,
+      "series": [
+        {
+          "month": "2024-07",
+          "cash_share": 39.3,
+          "mobile_share": 50.5
+        },
+        {
+          "month": "2024-08",
+          "cash_share": 37.1,
+          "mobile_share": 50.4
+        },
+        {
+          "month": "2024-09",
+          "cash_share": 37.4,
+          "mobile_share": 50.8
+        },
+        {
+          "month": "2024-10",
+          "cash_share": 39.1,
+          "mobile_share": 50.8
+        },
+        {
+          "month": "2024-11",
+          "cash_share": 36.7,
+          "mobile_share": 51.6
+        },
+        {
+          "month": "2024-12",
+          "cash_share": 37.5,
+          "mobile_share": 51.7
+        },
+        {
+          "month": "2025-01",
+          "cash_share": 37.7,
+          "mobile_share": 51.9
+        },
+        {
+          "month": "2025-02",
+          "cash_share": 36.0,
+          "mobile_share": 51.8
+        },
+        {
+          "month": "2025-03",
+          "cash_share": 37.0,
+          "mobile_share": 54.1
+        },
+        {
+          "month": "2025-04",
+          "cash_share": 33.7,
+          "mobile_share": 52.8
+        },
+        {
+          "month": "2025-05",
+          "cash_share": 35.2,
+          "mobile_share": 53.2
+        },
+        {
+          "month": "2025-06",
+          "cash_share": 34.8,
+          "mobile_share": 54.0
+        },
+        {
+          "month": "2025-07",
+          "cash_share": 34.0,
+          "mobile_share": 54.1
+        },
+        {
+          "month": "2025-08",
+          "cash_share": 31.2,
+          "mobile_share": 54.5
+        },
+        {
+          "month": "2025-09",
+          "cash_share": 32.4,
+          "mobile_share": 54.2
+        },
+        {
+          "month": "2025-10",
+          "cash_share": 34.4,
+          "mobile_share": 53.9
+        },
+        {
+          "month": "2025-11",
+          "cash_share": 31.7,
+          "mobile_share": 54.7
+        },
+        {
+          "month": "2025-12",
+          "cash_share": 32.5,
+          "mobile_share": 54.2
+        },
+        {
+          "month": "2026-01",
+          "cash_share": 31.8,
+          "mobile_share": 54.9
+        },
+        {
+          "month": "2026-02",
+          "cash_share": 32.3,
+          "mobile_share": 54.8
+        },
+        {
+          "month": "2026-03",
+          "cash_share": 32.4,
+          "mobile_share": 57.5
+        },
+        {
+          "month": "2026-04",
+          "cash_share": 31.6,
+          "mobile_share": 56.0
+        },
+        {
+          "month": "2026-05",
+          "cash_share": 31.0,
+          "mobile_share": 56.8
+        },
+        {
+          "month": "2026-06",
+          "cash_share": 30.0,
+          "mobile_share": 56.4
+        },
+        {
+          "month": "2026-07",
+          "cash_share": 30.7,
+          "mobile_share": 57.0
+        }
+      ],
+      "source": "Saudi Central Bank (SAMA) monthly statistics, via the KAPSARC open data portal"
+    },
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": {
+        "value": 92,
+        "rank": 1,
+        "n": 25,
+        "rank_min": 1,
+        "rank_max": 2,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Saudi Arabia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "SEN": {
+    "iso3": "SEN",
+    "market": "Senegal",
+    "subregion": "West and Central Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 76.46,
+        "moe": 2.6,
+        "subregion_median": 63.26,
+        "panel_median": 67.98,
+        "change": 20.5,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 36.97,
+        "moe": 3.0,
+        "subregion_median": 27.27,
+        "panel_median": 19.2,
+        "change": 25.37,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 32.73,
+        "moe": 2.9,
+        "subregion_median": 14.78,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 66.91,
+        "moe": 2.9,
+        "subregion_median": 55.07,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 17.2,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 6.53
+      },
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 11.14,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 4.54
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 39.49,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 40.57
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 26.81,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 23.49
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 5.15,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.17
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 3.46,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 3.36
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 60.24,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 44.34
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cash_only_merchant",
+        "title": "Widen acceptance",
+        "evidence": "17% paid cash because the shop only took cash.",
+        "ask": "Which small-merchant segments still lack acceptance, and would tap-to-phone fit?",
+        "context": null
+      },
+      {
+        "metric": "scam_contact",
+        "title": "Lead with security",
+        "evidence": "27% got a scam call or SMS last year.",
+        "ask": "How do you handle scam-driven disputes, and what would make customers feel safe paying digitally?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "39 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 48,
+        "rank": 12,
+        "n": 22,
+        "rank_min": 9,
+        "rank_max": 18,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 69,
+        "rank": 6,
+        "n": 25,
+        "rank_min": 4,
+        "rank_max": 11,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 71,
+        "rank": 6,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 11,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Senegal alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "SRB": {
+    "iso3": "SRB",
+    "market": "Serbia",
+    "subregion": "CIS and Eastern Europe",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 83.25,
+        "moe": 2.3,
+        "subregion_median": 83.25,
+        "panel_median": 67.98,
+        "change": -6.16,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 53.78,
+        "moe": 3.1,
+        "subregion_median": 53.78,
+        "panel_median": 19.2,
+        "change": 8.37,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 75.25,
+        "moe": 2.7,
+        "subregion_median": 67.74,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 48.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 17.4,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 9.66
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 21.22,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 16.57
+      }
+    ],
+    "risks": [
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 3.47,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 0.94
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "75% own a debit card; 24% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "cod_share",
+        "title": "Replace cash on delivery",
+        "evidence": "17% paid cash on delivery online; 17% paid digitally.",
+        "ask": "Which online merchants would move to card or pay-by-link checkout?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "21% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 27,
+        "rank": 21,
+        "n": 22,
+        "rank_min": 17,
+        "rank_max": 22,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 64,
+        "rank": 7,
+        "n": 25,
+        "rank_min": 4,
+        "rank_max": 9,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Serbia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "ZAF": {
+    "iso3": "ZAF",
+    "market": "South Africa",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 81.13,
+        "moe": 2.4,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": -4.25,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 46.92,
+        "moe": 3.1,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": -7.15,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 59.84,
+        "moe": 3.0,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 31.62,
+        "moe": 2.9,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 34.2,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 22.3,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 11.75,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 2.0,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 2.85,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 59.56,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "60% own a debit card; 10% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "34 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "22% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 35,
+        "rank": 20,
+        "n": 22,
+        "rank_min": 14,
+        "rank_max": 20,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 57,
+        "rank": 9,
+        "n": 25,
+        "rank_min": 7,
+        "rank_max": 12,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 52,
+        "rank": 11,
+        "n": 19,
+        "rank_min": 6,
+        "rank_max": 14,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not South Africa alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "TZA": {
+    "iso3": "TZA",
+    "market": "Tanzania",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 59.83,
+        "moe": 3.0,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": 7.39,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 3.86,
+        "moe": 1.2,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": -0.63,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 14.08,
+        "moe": 2.2,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 52.85,
+        "moe": 3.1,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 50.48,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 55.97,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 40.17,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 27.24
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 10.61,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 7.29
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 55.17,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 1.96,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.56,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 24.77,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "50% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      },
+      {
+        "metric": "scam_contact",
+        "title": "Lead with security",
+        "evidence": "55% got a scam call or SMS last year.",
+        "ask": "How do you handle scam-driven disputes, and what would make customers feel safe paying digitally?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "56 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 81,
+        "rank": 2,
+        "n": 22,
+        "rank_min": 1,
+        "rank_max": 7,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 39,
+        "rank": 17,
+        "n": 25,
+        "rank_min": 10,
+        "rank_max": 24,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 75,
+        "rank": 4,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 10,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Tanzania alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "TUN": {
+    "iso3": "TUN",
+    "market": "Tunisia",
+    "subregion": "North Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 37.84,
+        "moe": 3.0,
+        "subregion_median": 40.48,
+        "panel_median": 67.98,
+        "change": 0.99,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 4.9,
+        "moe": 1.3,
+        "subregion_median": 6.12,
+        "panel_median": 19.2,
+        "change": -1.77,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 25.7,
+        "moe": 2.7,
+        "subregion_median": 26.46,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 2.65,
+        "moe": 1.0,
+        "subregion_median": 5.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 62.16,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 59.52
+      },
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 7.48,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 3.96
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 11.24,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 11.78
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 24.38,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 24.38
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 4.79,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 6.93
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.1,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 0.27
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 1.46,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 1.21
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 55.21,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 55.21
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "cod_share",
+        "title": "Replace cash on delivery",
+        "evidence": "7% paid cash on delivery online; 1% paid digitally.",
+        "ask": "Which online merchants would move to card or pay-by-link checkout?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "62% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "11% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 52,
+        "rank": 9,
+        "n": 22,
+        "rank_min": 9,
+        "rank_max": 15,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 21,
+        "rank": 24,
+        "n": 25,
+        "rank_min": 17,
+        "rank_max": 24,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 27,
+        "rank": 17,
+        "n": 19,
+        "rank_min": 12,
+        "rank_max": 19,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Tunisia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "UGA": {
+    "iso3": "UGA",
+    "market": "Uganda",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 72.83,
+        "moe": 2.8,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": 6.91,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 11.67,
+        "moe": 2.0,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": 1.34,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 9.27,
+        "moe": 1.8,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 67.74,
+        "moe": 2.9,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 61.16,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 46.47,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      },
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 15.77,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 7.29
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 7.81,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 5.58
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 37.14,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 3.13,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 2.55,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 38.39,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "61 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "cash_habit",
+        "title": "Shift cash-by-habit shoppers",
+        "evidence": "46% pay in store with cash out of habit.",
+        "ask": "Where could rewards or merchant offers change the default at checkout?",
+        "context": null
+      },
+      {
+        "metric": "wallet_card_gap",
+        "title": "Link wallets to cards",
+        "evidence": "68% have mobile money; 9% own a debit card.",
+        "ask": "A competitor wallet card is live. What would make your customers choose a Visa credential instead?",
+        "context": {
+          "owner": "Mastercard",
+          "date": "2025-02",
+          "fact": "MTN MoMo Uganda launched a Mastercard virtual card linked to the MoMo wallet.",
+          "source": "Mastercard press release",
+          "url": "https://www.mastercard.com/news/eemea/en/newsroom/press-releases/en/2025-1/february/mtn-momo-uganda-introduces-the-virtual-card-by-momo-to-enable-e-commerce-growth"
+        }
+      }
+    ],
+    "context": [
+      {
+        "owner": "Mastercard",
+        "date": "2025-02",
+        "fact": "MTN MoMo Uganda launched a Mastercard virtual card linked to the MoMo wallet.",
+        "source": "Mastercard press release",
+        "url": "https://www.mastercard.com/news/eemea/en/newsroom/press-releases/en/2025-1/february/mtn-momo-uganda-introduces-the-virtual-card-by-momo-to-enable-e-commerce-growth"
+      }
+    ],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 93,
+        "rank": 1,
+        "n": 22,
+        "rank_min": 1,
+        "rank_max": 2,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 52,
+        "rank": 11,
+        "n": 25,
+        "rank_min": 6,
+        "rank_max": 21,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 77,
+        "rank": 3,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 7,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Uganda alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "UKR": {
+    "iso3": "UKR",
+    "market": "Ukraine",
+    "subregion": "CIS and Eastern Europe",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 87.58,
+        "moe": 2.0,
+        "subregion_median": 83.25,
+        "panel_median": 67.98,
+        "change": 4.02,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 73.61,
+        "moe": 2.7,
+        "subregion_median": 53.78,
+        "panel_median": 19.2,
+        "change": 15.07,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 81.78,
+        "moe": 2.4,
+        "subregion_median": 67.74,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 48.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "cash_on_delivery",
+        "label": "Paid cash on delivery online",
+        "value": 18.47,
+        "unit": "%",
+        "panel_median": 3.72,
+        "subregion_median": 9.66
+      },
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 13.98,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 21.57
+      }
+    ],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "82% own a debit card; 41% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "cod_share",
+        "title": "Replace cash on delivery",
+        "evidence": "18% paid cash on delivery online; 33% paid digitally.",
+        "ask": "Which online merchants would move to card or pay-by-link checkout?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "14 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": {
+        "value": 91,
+        "rank": 2,
+        "n": 25,
+        "rank_min": 1,
+        "rank_max": 2,
+        "n_weightings": 20
+      },
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not Ukraine alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "ARE": {
+    "iso3": "ARE",
+    "market": "United Arab Emirates",
+    "subregion": "Gulf",
+    "survey_year": 2021,
+    "fresh": false,
+    "notes": [
+      "Latest survey for United Arab Emirates is 2021 (not in the 2024 wave).",
+      "Only 17 of 37 measures reported; gaps show as 'not surveyed'."
+    ],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 85.74,
+        "moe": 2.2,
+        "subregion_median": 80.58,
+        "panel_median": 67.98,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": null,
+        "moe": null,
+        "subregion_median": 64.16,
+        "panel_median": 19.2,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 68.84,
+        "moe": 2.9,
+        "subregion_median": 73.27,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": null
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 13.26,
+        "moe": 2.1,
+        "subregion_median": 24.88,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": null
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 15.52,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 15.52
+      }
+    ],
+    "risks": [],
+    "talking_points": [
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "16% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "69% own a debit card; 27% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": null,
+        "title": "Start from the bank's data",
+        "evidence": "Findex has only 17 of 37 measures for United Arab Emirates.",
+        "ask": "Can you share card activity by segment (active vs dormant cards, cash share) before we meet?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": null,
+      "readiness_score": null,
+      "risk_score": null
+    },
+    "region_line": "CEMEA region (Visa, not United Arab Emirates alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "UZB": {
+    "iso3": "UZB",
+    "market": "Uzbekistan",
+    "subregion": "CIS and Eastern Europe",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 59.66,
+        "moe": 3.0,
+        "subregion_median": 83.25,
+        "panel_median": 67.98,
+        "change": 15.52,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 38.09,
+        "moe": 3.0,
+        "subregion_median": 53.78,
+        "panel_median": 19.2,
+        "change": 5.46,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 52.58,
+        "moe": 3.1,
+        "subregion_median": 67.74,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": null,
+        "moe": null,
+        "subregion_median": 48.86,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "wage_gap",
+        "label": "Paid wages outside an account",
+        "value": 14.74,
+        "unit": "%",
+        "panel_median": 10.93,
+        "subregion_median": 8.03
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 40.34,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 16.75
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 3.68,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 3.68
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 0.19,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 0.19
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 0.12,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 0.94
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 46.88,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 46.88
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "credit_gap",
+        "title": "Grow credit carefully",
+        "evidence": "53% own a debit card; 7% a credit card.",
+        "ask": "Is there appetite for entry-level credit or instalments, and what would your risk team need to see?",
+        "context": null
+      },
+      {
+        "metric": "wage_gap",
+        "title": "Digitise wages",
+        "evidence": "15% of adults are paid wages outside an account.",
+        "ask": "Which large employers could you move to payroll or prepaid cards?",
+        "context": null
+      },
+      {
+        "metric": "unbanked",
+        "title": "Reach adults with no account",
+        "evidence": "40% of adults have no account.",
+        "ask": "Which onboarding routes do you offer: simple KYC, agents, wallet-linked cards?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 39,
+        "rank": 18,
+        "n": 22,
+        "rank_min": 11,
+        "rank_max": 19,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 46,
+        "rank": 14,
+        "n": 25,
+        "rank_min": 10,
+        "rank_max": 16,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 20,
+        "rank": 19,
+        "n": 19,
+        "rank_min": 12,
+        "rank_max": 19,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Uzbekistan alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  },
+  "ZMB": {
+    "iso3": "ZMB",
+    "market": "Zambia",
+    "subregion": "East and Southern Africa",
+    "survey_year": 2024,
+    "fresh": true,
+    "notes": [],
+    "kpis": [
+      {
+        "metric": "account",
+        "label": "Account ownership",
+        "value": 72.7,
+        "moe": 2.8,
+        "subregion_median": 72.76,
+        "panel_median": 67.98,
+        "change": 24.18,
+        "prev_year": 2021
+      },
+      {
+        "metric": "merchant_payment",
+        "label": "Made a digital merchant payment",
+        "value": 19.2,
+        "moe": 2.4,
+        "subregion_median": 15.43,
+        "panel_median": 19.2,
+        "change": 10.78,
+        "prev_year": 2021
+      },
+      {
+        "metric": "debit_card",
+        "label": "Owns a debit card",
+        "value": 12.63,
+        "moe": 2.1,
+        "subregion_median": 13.44,
+        "panel_median": 28.59,
+        "change": null,
+        "prev_year": 2021
+      },
+      {
+        "metric": "mobile_money",
+        "label": "Mobile money account",
+        "value": 69.31,
+        "moe": 2.9,
+        "subregion_median": 60.3,
+        "panel_median": 32.79,
+        "change": null,
+        "prev_year": 2021
+      }
+    ],
+    "opportunities": [
+      {
+        "metric": "activation_gap",
+        "label": "Have an account but no digital shop payment",
+        "value": 53.51,
+        "unit": "pts",
+        "panel_median": 34.2,
+        "subregion_median": 48.21
+      },
+      {
+        "metric": "cash_habit",
+        "label": "Pay cash in store out of habit",
+        "value": 42.36,
+        "unit": "%",
+        "panel_median": 24.17,
+        "subregion_median": 35.25
+      },
+      {
+        "metric": "cash_only_merchant",
+        "label": "Paid cash because the shop only took cash",
+        "value": 6.1,
+        "unit": "%",
+        "panel_median": 5.62,
+        "subregion_median": 5.58
+      },
+      {
+        "metric": "unbanked",
+        "label": "No account at all",
+        "value": 27.3,
+        "unit": "%",
+        "panel_median": 32.02,
+        "subregion_median": 27.24
+      }
+    ],
+    "risks": [
+      {
+        "metric": "scam_contact",
+        "label": "Got a scam call or SMS last year",
+        "value": 44.75,
+        "unit": "%",
+        "panel_median": 12.37,
+        "subregion_median": 40.94
+      },
+      {
+        "metric": "scam_paid",
+        "label": "Sent money to a scam request",
+        "value": 3.37,
+        "unit": "%",
+        "panel_median": 1.96,
+        "subregion_median": 2.56
+      },
+      {
+        "metric": "distrust_digital",
+        "label": "Pay cash because they distrust cards or phones",
+        "value": 3.1,
+        "unit": "%",
+        "panel_median": 1.54,
+        "subregion_median": 2.16
+      },
+      {
+        "metric": "phone_locked",
+        "label": "Phone has a PIN or fingerprint lock",
+        "value": 44.4,
+        "unit": "%",
+        "panel_median": 46.88,
+        "subregion_median": 41.39
+      }
+    ],
+    "talking_points": [
+      {
+        "metric": "scam_contact",
+        "title": "Lead with security",
+        "evidence": "45% got a scam call or SMS last year.",
+        "ask": "How do you handle scam-driven disputes, and what would make customers feel safe paying digitally?",
+        "context": null
+      },
+      {
+        "metric": "activation_gap",
+        "title": "Activate existing accounts",
+        "evidence": "54 points of adults have an account but don't pay shops digitally.",
+        "ask": "Which of your customers hold cards they never use at shops, and what would trigger the first tap?",
+        "context": null
+      },
+      {
+        "metric": "wallet_card_gap",
+        "title": "Link wallets to cards",
+        "evidence": "69% have mobile money; 13% own a debit card.",
+        "ask": "How many of your wallet customers have a card credential for online and shop payments?",
+        "context": null
+      }
+    ],
+    "context": [],
+    "local_data": null,
+    "scores": {
+      "headroom_score": {
+        "value": 70,
+        "rank": 6,
+        "n": 22,
+        "rank_min": 4,
+        "rank_max": 12,
+        "n_weightings": 20
+      },
+      "readiness_score": {
+        "value": 56,
+        "rank": 10,
+        "n": 25,
+        "rank_min": 5,
+        "rank_max": 20,
+        "n_weightings": 20
+      },
+      "risk_score": {
+        "value": 81,
+        "rank": 2,
+        "n": 19,
+        "rank_min": 1,
+        "rank_max": 7,
+        "n_weightings": 72
+      }
+    },
+    "region_line": "CEMEA region (Visa, not Zambia alone): payments volume +12.6% in the quarter to Sep 2026 vs +9.5% for Visa overall. Cash is 34% of CEMEA Visa volume vs 14% Visa-wide."
+  }
+}
