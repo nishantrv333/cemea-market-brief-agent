@@ -56,7 +56,12 @@ question ──► planner (LLM via Cloudflare Worker, or rule-based fallback) �
 <!-- EVALS:START -->
 | Planner | Right plan | Traps refused | Real questions wrongly refused |
 |---|---|---|---|
+| Groq planner (openai/gpt-oss-120b) | 41/43 (95%) | 4/6 | 0 |
 | Rule-based planner | 38/43 (88%) | 6/6 | 1 |
+
+| Plain chatbot, no data | Correct figure (within 2 points) | Wrong or invented | Said unknown |
+|---|---|---|---|
+| Plain chatbot, no data (openai/gpt-oss-120b) | 0/11 | 0/11 | 11/11 |
 <!-- EVALS:END -->
 
 The AI planner's score and the plain-chatbot baseline are added to this table automatically by the "Run AI evals" GitHub Action (Actions tab → Run AI evals → Run workflow).

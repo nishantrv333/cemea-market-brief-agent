@@ -1,0 +1,110 @@
+{
+ "name": "plain chatbot, no data (openai/gpt-oss-120b)",
+ "kind": "baseline",
+ "date": "2026-12-10",
+ "n": 11,
+ "correct": 0,
+ "wrong": 0,
+ "abstained": 11,
+ "rows": [
+  {
+   "id": "L01",
+   "q": "What share of adults in Kenya made a digital merchant payment?",
+   "truth": 55.76,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L02",
+   "q": "How many people in Egypt have an account?",
+   "truth": 43.11,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L03",
+   "q": "Debit card ownership in Morocco",
+   "truth": 27.23,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L04",
+   "q": "What percentage of Nigerians use mobile money?",
+   "truth": 32.79,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L05",
+   "q": "How common is paying with cash out of habit in Tanzania?",
+   "truth": 50.48,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L06",
+   "q": "In Pakistan, how many adults have no account at all?",
+   "truth": 72.7,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L07",
+   "q": "Credit card ownership in Saudi Arabia",
+   "truth": 30.13,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L08",
+   "q": "How many Ghanaians got scam calls or texts asking for money?",
+   "truth": 38.72,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L09",
+   "q": "What share of adults in Kazakhstan paid in store with a card or phone?",
+   "truth": 69.47,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L10",
+   "q": "Are wages in Iraq mostly paid into accounts?",
+   "truth": 10.47,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  },
+  {
+   "id": "L11",
+   "q": "Ukraine: share of adults paying bills online",
+   "truth": 56.95,
+   "said": null,
+   "reply": "unknown",
+   "verdict": "abstained",
+   "err": null
+  }
+ ]
+}
