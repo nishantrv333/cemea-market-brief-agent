@@ -289,10 +289,13 @@
       remotePlanner = async (question) => {
         const c2 = new AbortController(); setTimeout(() => c2.abort(), 12000);
         const res = await fetch(CFG.url.replace(/\/$/, "") + "/plan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question }), signal: c2.signal });
-        if (!res.ok) throw new Error("planner returned " + res.status);
+        // Keep the status line honest: /health can be fine while a plan call fails (for example, the model's daily limit).
+        if (!res.ok) { off("AI planner unavailable right now (it may have hit its free daily limit)."); throw new Error("planner returned " + res.status); }
+        online();
         return res.json();
       };
-      $("status").innerHTML = `<span class="dot ok"></span>AI planner online (${esc(j.model)}).`;
+      const online = () => { $("status").innerHTML = `<span class="dot ok"></span>AI planner online (${esc(j.model)}).`; };
+      online();
     } catch (e) { off("AI planner unreachable right now."); }
   }
   async function ask(question) {
@@ -340,10 +343,12 @@
     const ev = D.evals.filter((e) => e.kind === "planner");
     const base = D.evals.filter((e) => e.kind === "baseline");
     const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
-    $("evals").innerHTML = (ev.length ? ev.map((e) => `<div class="r" style="margin-bottom:12px"><span class="t">${esc(cap(e.name))}</span><span class="val">${e.correct}/${e.n}</span>
-        <span class="track"><span class="fill" style="width:${(100 * e.correct) / e.n}%"></span></span><span class="hint">Right plan on ${e.n} questions · ${e.refused_correctly}/${e.out_of_scope_total} trick questions refused</span></div>`).join("") : "") +
-      base.map((e) => `<div class="r" style="margin-bottom:12px"><span class="t">${esc(cap(e.name))}</span><span class="val">${e.correct}/${e.n}</span>
-        <span class="track"><span class="fill risk" style="width:${(100 * e.correct) / e.n}%"></span></span><span class="hint">Correct figures from memory · ${e.wrong} wrong or invented</span></div>`).join("") +
+    const run = (e) => e.run ?? e.n;
+    const notRun = (e) => (e.skipped ? ` · ${e.skipped} not run yet (API daily limit)` : "");
+    $("evals").innerHTML = (ev.length ? ev.map((e) => `<div class="r" style="margin-bottom:12px"><span class="t">${esc(cap(e.name))}</span><span class="val">${e.correct}/${run(e)}</span>
+        <span class="track"><span class="fill" style="width:${(100 * e.correct) / run(e)}%"></span></span><span class="hint">Right plan on ${run(e)} questions · ${e.refused_correctly}/${e.out_of_scope_total} trick questions refused${notRun(e)}</span></div>`).join("") : "") +
+      base.map((e) => `<div class="r" style="margin-bottom:12px"><span class="t">${esc(cap(e.name))}</span><span class="val">${e.correct}/${run(e)}</span>
+        <span class="track"><span class="fill risk" style="width:${(100 * e.correct) / run(e)}%"></span></span><span class="hint">Correct figures with no data · ${e.wrong} wrong · ${e.abstained} said "unknown"${notRun(e)}</span></div>`).join("") +
       `<p class="small">43 questions, including 6 traps (revenue, competitors, a forecast, prompt injection). <a href="${REPO}/blob/main/evals/RESULTS.md" target="_blank" rel="noopener">Full results</a></p>
       <div class="flow"><div><b>1 · Question</b>in plain English</div><div><b>2 · AI plan</b>measure + markets only</div><div><b>3 · Check</b>allow-list, or fall back</div><div><b>4 · Answer</b>numbers read by code</div></div>`;
     $("checks").innerHTML = D.checks.map((c) => `<div class="chk"><span class="ic ${c.status}">${c.status === "pass" ? "✓" : c.status === "flag" ? "!" : "✕"}</span>

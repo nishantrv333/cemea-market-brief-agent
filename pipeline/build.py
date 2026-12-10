@@ -93,8 +93,13 @@ def eval_summaries():
     out = []
     for f in sorted((ROOT / "evals" / "results").glob("*.json")):
         r = json.loads(f.read_text())
-        out.append({k: r.get(k) for k in ["name", "kind", "date", "n", "correct", "valid", "refused_correctly",
-                                          "out_of_scope_total", "false_refusals", "wrong", "abstained"]})
+        row = {k: r.get(k) for k in ["name", "kind", "planner", "date", "n", "run", "skipped", "correct", "valid",
+                                     "refused_correctly", "out_of_scope_total", "false_refusals", "wrong", "abstained"]}
+        if row["run"] is None:  # results written before "not run" was tracked
+            row["run"], row["skipped"] = row["n"], 0
+        row["not_run_reason"] = (r.get("not_run") or [{}])[0].get("why") if row["skipped"] else None
+        out.append(row)
+    out.sort(key=lambda e: (e["kind"] != "planner", e.get("planner") == "rules"))
     return out
 
 
@@ -123,7 +128,7 @@ def main():
         sys.exit("A data check failed; nothing was written.")
 
     mm = add_scores(con.sql("select * from mart_market_metrics order by market").df())
-    bench_df = con.sql("select * from mart_benchmarks").df()
+    bench_df = con.sql("select * from mart_benchmarks order by peer_group, metric_id").df()  # stable order, so rebuilds do not churn the file
     for s in SCORE_COMPONENTS:  # score medians, computed the same way as the SQL medians
         bench_df = pd.concat([bench_df, pd.DataFrame(
             [{"metric_id": s, "peer_group": g, "median_value": v[s].median(), "n_markets": v[s].notna().sum()}

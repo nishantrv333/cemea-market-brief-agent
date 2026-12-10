@@ -26,8 +26,8 @@ def _result(cid, name, status, detail):
 def run_findex_checks(con):
     out = []
     stg = con.sql("select * from stg_findex").df()
-    latest = con.sql("select * from int_findex_latest").df()
-    waves = con.sql("select w.*, m.market from int_market_waves w join raw_markets m using (iso3)").df()
+    latest = con.sql("select * from int_findex_latest order by iso3, indicator_id").df()
+    waves = con.sql("select w.*, m.market from int_market_waves w join raw_markets m using (iso3) order by m.market").df()
 
     bad = stg[(stg.value_pct < 0) | (stg.value_pct > 100)]
     out.append(_result("F1", "Every Findex value is a percentage between 0 and 100",

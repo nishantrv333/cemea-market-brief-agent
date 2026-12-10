@@ -51,17 +51,21 @@ question ──► planner (LLM via Cloudflare Worker, or rule-based fallback) �
 
 ## Evals
 
-`evals/questions.json` has 43 questions: lookups, rankings, comparisons, briefs, region figures and six traps (revenue, competitors, a forecast, fees, prompt injection, trivia). The eval runner scores whether each question became the right plan. A baseline asks a plain chatbot the same lookup questions with no data, to show how often it states a figure that is wrong.
+`evals/questions.json` has 43 questions: lookups, rankings, comparisons, briefs, region figures and six traps (revenue, competitors, a forecast, fees, prompt injection, trivia). The eval runner scores whether each question became the right plan. A baseline asks a plain chatbot the same lookup questions with no data: does it state a wrong figure, or say it doesn't know?
 
 <!-- EVALS:START -->
 | Planner | Right plan | Traps refused | Real questions wrongly refused |
 |---|---|---|---|
-| Groq planner (openai/gpt-oss-120b) | 41/43 (95%) | 4/6 | 0 |
+| Groq planner (openai/gpt-oss-120b) | 41/41 (100%) | 4/4 | 0 |
 | Rule-based planner | 38/43 (88%) | 6/6 | 1 |
+
+*Groq planner (openai/gpt-oss-120b): 2 of 43 questions not run yet (Groq's free daily token limit ran out). The next run asks only those.*
 
 | Plain chatbot, no data | Correct figure (within 2 points) | Wrong or invented | Said unknown |
 |---|---|---|---|
 | Plain chatbot, no data (openai/gpt-oss-120b) | 0/11 | 0/11 | 11/11 |
+
+The plain chatbot invented no figures, but it could not answer any of the 11 lookups either. The agent answers 11 of the same 11 from the data, with the source.
 <!-- EVALS:END -->
 
 The AI planner's score and the plain-chatbot baseline are added to this table automatically by the "Run AI evals" GitHub Action (Actions tab → Run AI evals → Run workflow).

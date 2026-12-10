@@ -848,5 +848,10 @@
    "match": true,
    "why": ""
   }
- ]
+ ],
+ "planner": "rules",
+ "run": 43,
+ "skipped": 0,
+ "out_of_scope_not_run": 0,
+ "not_run": []
 }

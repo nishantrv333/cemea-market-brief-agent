@@ -7,7 +7,7 @@ The rule I followed: before writing code, check whether something that already e
 | Option | What it would give | Gap | Verdict |
 |---|---|---|---|
 | World Bank's own Findex tools (Data360, visualisation pages) | Country charts and downloads | No CEMEA peer view, no brief, nothing for a meeting | Use as the source, not the product |
-| A general chatbot (ChatGPT, Copilot chat) | Answers in plain English | States figures from memory; the baseline eval measures how often they are wrong | Not safe for client-facing numbers |
+| A general chatbot (ChatGPT, Copilot chat) | Answers in plain English | Has no access to the data: in the baseline eval it said "unknown" to all 11 Findex lookups. It did not invent figures, but it could not answer | Not safe for client-facing numbers |
 | Power BI report on the same marts | Dashboards, filters, Copilot in Power BI for Q&A | The brief and talking points still need writing; Q&A quality depends on the semantic model | **Configure, inside Visa** (see mapping) |
 | Copilot Studio agent | Chat inside Teams, grounded on SharePoint or Dataverse, actions via Power Automate | Free-text answers over documents can still misquote numbers unless they are tied to structured data | **Configure, inside Visa**, with the plan-and-validate pattern below |
 | Custom build (this repo) | Full control of the pattern; runs anywhere for a demo | Another app to maintain if it stays standalone | Built here as a **portable prototype**: no access to Visa's tenant |

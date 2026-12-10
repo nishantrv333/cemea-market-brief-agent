@@ -1,268 +1,268 @@
 metric_id,peer_group,median_value,n_markets
-account,CIS and Eastern Europe,83.2544458500274,5
-mobile_money,CIS and Eastern Europe,48.8575255414164,1
-used_credit_card,CIS and Eastern Europe,17.8417296530662,5
-made_digital_payment,CIS and Eastern Europe,48.4128211845968,4
-online_digital_payment,CIS and Eastern Europe,17.2684720648105,5
-bills_online,CIS and Eastern Europe,35.3985081748754,5
-wages,CIS and Eastern Europe,45.20166512066875,4
-distrust_digital,CIS and Eastern Europe,0.9438345819144265,4
-phone,CIS and Eastern Europe,93.3577213993211,5
-smartphone,CIS and Eastern Europe,81.1202756743605,5
-bank_account,East and Southern Africa,35.8005840091179,6
-merchant_payment,East and Southern Africa,15.43382364033365,6
-cash_on_delivery,East and Southern Africa,2.387315207806345,6
-wages_into_account,East and Southern Africa,15.52574838270635,6
-cash_habit,East and Southern Africa,35.245578584751556,6
-cash_only_merchant,East and Southern Africa,5.581032054342556,6
-scam_paid,East and Southern Africa,2.56370115478177,6
-unbanked,East and Southern Africa,27.235099842206303,6
-activation_gap,East and Southern Africa,48.21260232899064,6
-wage_gap,East and Southern Africa,7.290034688107552,6
-credit_gap,East and Southern Africa,12.819491762611733,6
-digital_payment_change,East and Southern Africa,7.4928885515595525,6
-account,North Africa,40.4789614181403,4
-mobile_money,North Africa,5.87569734038546,3
-used_credit_card,North Africa,2.266517890084045,4
-made_digital_payment,North Africa,10.7893381286942,3
-online_digital_payment,North Africa,2.93441235829036,4
-bills_online,North Africa,3.1263802707628647,4
-wages,North Africa,26.8708041368911,3
-distrust_digital,North Africa,1.20671027479831,3
-phone,North Africa,92.9898943531003,4
-smartphone,North Africa,66.99570205957696,4
-debit_card,West and Central Africa,14.7780628900668,5
-credit_card,West and Central Africa,3.2263225181904,5
-digital_payment,West and Central Africa,59.6364668384663,5
-instore_card_phone,West and Central Africa,23.7052315294326,5
-cash_cheaper,West and Central Africa,1.67685120567339,5
-scam_contact,West and Central Africa,23.4896177471187,5
-account_change,West and Central Africa,13.012630451794891,5
-wallet_card_gap,Gulf,-47.51566305374155,2
-digital_account,Gulf,74.6341388651363,1
-cod_share,Gulf,20.269994800243715,1
-account,Levant and Iraq,30.1610517779513,3
-mobile_money,Levant and Iraq,11.8649862957934,3
-used_credit_card,Levant and Iraq,5.22087255953535,3
-made_digital_payment,Levant and Iraq,16.8986510703785,3
-online_digital_payment,Levant and Iraq,4.0143598385368,3
-bills_online,Levant and Iraq,6.44152497217569,3
-wages,Levant and Iraq,30.9481798008004,3
-distrust_digital,Levant and Iraq,1.15892815374658,3
-phone,Levant and Iraq,91.4663609307684,3
-smartphone,Levant and Iraq,73.1928124585995,3
-bank_account,Pakistan,18.2812619629943,1
-merchant_payment,Pakistan,4.26709818154803,1
-cash_on_delivery,Pakistan,1.43927543335063,1
-wages_into_account,Pakistan,9.48151520748738,1
-cash_habit,Pakistan,12.3640939443845,1
-cash_only_merchant,Pakistan,9.33476066651703,1
-scam_paid,Pakistan,1.25646443748467,1
-unbanked,Pakistan,72.7039928238075,1
-activation_gap,Pakistan,23.02890899464447,1
-wage_gap,Pakistan,18.82577744522992,1
-credit_gap,Pakistan,8.924496501984581,1
-digital_payment_change,Pakistan,7.018471556488798,1
-debit_card,CIS and Eastern Europe,67.7416494498694,5
-credit_card,CIS and Eastern Europe,24.2905796677352,5
-digital_payment,CIS and Eastern Europe,77.04588083377,5
-instore_card_phone,CIS and Eastern Europe,52.9674070123395,5
-cash_cheaper,CIS and Eastern Europe,0.19333726634993498,4
-account_change,CIS and Eastern Europe,5.940180226779191,5
-digital_account,East and Southern Africa,68.6546028175739,6
-phone_locked,East and Southern Africa,41.39109556257485,6
-wallet_card_gap,East and Southern Africa,47.7267833005515,6
-cod_share,East and Southern Africa,34.370384112891706,6
-merchant_payment_change,East and Southern Africa,2.3613058694930444,6
-debit_card,North Africa,26.463529425666103,4
-credit_card,North Africa,3.906719569162075,4
-digital_payment,North Africa,27.8364948034084,4
-instore_card_phone,North Africa,5.2091997603659355,4
-cash_cheaper,North Africa,0.190466879215959,3
-scam_contact,North Africa,6.92658374193347,3
-account_change,North Africa,0.5023722148554945,4
-account,West and Central Africa,63.2613514491542,5
-mobile_money,West and Central Africa,55.0654518411428,5
-used_credit_card,West and Central Africa,1.88242972291239,5
-made_digital_payment,West and Central Africa,56.4561863830592,5
-online_digital_payment,West and Central Africa,4.96166249696738,5
-bills_online,West and Central Africa,16.2251430437362,5
-wages,West and Central Africa,26.8380174613164,5
-distrust_digital,West and Central Africa,3.35500614260201,5
-phone,West and Central Africa,87.3129337031369,5
-smartphone,West and Central Africa,45.7115531108595,5
-scam_contact,CIS and Eastern Europe,3.68033964447765,1
-bank_account,Gulf,80.1379428151382,4
-cash_on_delivery,Gulf,5.6922848965923,2
-wages_into_account,Gulf,15.7292327685083,1
-unbanked,Gulf,19.4184980859305,4
-wage_gap,Gulf,15.5192018994338,1
-credit_gap,Gulf,43.9107937366274,2
-merchant_payment,Gulf,64.1603226021606,1
-activation_gap,Gulf,14.680629121033888,1
-digital_payment_change,Gulf,2.270055227600693,1
-debit_card,Levant and Iraq,23.815202158749,3
-credit_card,Levant and Iraq,6.75801986165761,3
-digital_payment,Levant and Iraq,24.9791766774297,3
-instore_card_phone,Levant and Iraq,9.07621908023377,3
-cash_cheaper,Levant and Iraq,0.356594370363807,3
-scam_contact,Levant and Iraq,8.0125876454895,3
-account_change,Levant and Iraq,2.3407597594090994,3
-digital_account,Pakistan,19.848369637878,1
-phone_locked,Pakistan,29.217729741789,1
-wallet_card_gap,Pakistan,7.798886919159399,1
-cod_share,Pakistan,36.96835082351992,1
-merchant_payment_change,Pakistan,3.19308263503782,1
-digital_account,CIS and Eastern Europe,60.7697129671636,5
-wallet_card_gap,CIS and Eastern Europe,-18.884123908453,1
-cod_share,CIS and Eastern Europe,36.14804297335665,5
-merchant_payment_change,CIS and Eastern Europe,12.789263185724408,5
-debit_card,East and Southern Africa,13.4435514483621,6
-credit_card,East and Southern Africa,2.1585896650509753,6
-digital_payment,East and Southern Africa,68.9070077408658,6
-instore_card_phone,East and Southern Africa,14.202623618682349,6
-cash_cheaper,East and Southern Africa,2.530141059960335,6
-scam_contact,East and Southern Africa,40.9431535168087,6
-account_change,East and Southern Africa,7.1537776144473995,6
-digital_account,North Africa,14.24770604563815,4
-phone_locked,North Africa,55.2122969552347,3
-wallet_card_gap,North Africa,-21.35454165669864,3
-cod_share,North Africa,54.94675886701083,4
-merchant_payment_change,North Africa,0.6324561447047348,4
-bank_account,West and Central Africa,38.7411033756908,5
-merchant_payment,West and Central Africa,27.2660123933136,5
-cash_on_delivery,West and Central Africa,4.53549372631265,5
-wages_into_account,West and Central Africa,19.560816168112,5
-cash_habit,West and Central Africa,35.6375884306652,5
-cash_only_merchant,West and Central Africa,6.52736533071191,5
-scam_paid,West and Central Africa,2.17135225068774,5
-unbanked,West and Central Africa,36.7386485508458,5
-activation_gap,West and Central Africa,40.5659928439776,5
-wage_gap,West and Central Africa,7.8436083532556005,5
-credit_gap,West and Central Africa,10.35579018118062,5
-digital_payment_change,West and Central Africa,14.797676531277205,5
-phone_locked,CIS and Eastern Europe,46.8758673697181,1
-account,Gulf,80.58150191406949,4
-mobile_money,Gulf,24.879558703341154,2
-used_credit_card,Gulf,22.73218714143285,2
-made_digital_payment,Gulf,74.7570463451201,1
-online_digital_payment,Gulf,22.39003556124945,2
-bills_online,Gulf,34.3645114895234,2
-wages,Gulf,31.2484346679421,1
-phone,Gulf,97.7107302911972,3
-smartphone,Gulf,93.7962047840081,3
-digital_account,Levant and Iraq,19.3909089776292,3
-phone_locked,Levant and Iraq,67.1035437542522,3
-wallet_card_gap,Levant and Iraq,-10.65726137979997,3
-cod_share,Levant and Iraq,60.89598219947841,3
-merchant_payment_change,Levant and Iraq,1.28452384906875,3
-debit_card,Pakistan,10.5589774051284,1
-credit_card,Pakistan,1.63448090314382,1
-digital_payment,Pakistan,24.6417987562611,1
-instore_card_phone,Pakistan,3.30250247091416,1
-cash_cheaper,Pakistan,0.690257668379639,1
-scam_contact,Pakistan,11.814625012777,1
-account_change,Pakistan,6.3153760445411,1
-bank_account,CIS and Eastern Europe,83.2544458500274,5
-merchant_payment,CIS and Eastern Europe,53.7800118219304,5
-cash_on_delivery,CIS and Eastern Europe,9.66178158117717,5
-wages_into_account,CIS and Eastern Europe,39.34255072262785,4
-cash_habit,CIS and Eastern Europe,16.56587294189965,4
-cash_only_merchant,CIS and Eastern Europe,1.023566369720667,4
-unbanked,CIS and Eastern Europe,16.745554149972605,5
-activation_gap,CIS and Eastern Europe,21.5718408576291,5
-wage_gap,CIS and Eastern Europe,8.027788341818951,4
-credit_gap,CIS and Eastern Europe,45.79832985177913,5
-digital_payment_change,CIS and Eastern Europe,7.095744775138499,5
-account,East and Southern Africa,72.7649001577937,6
-mobile_money,East and Southern Africa,60.2961395740664,6
-used_credit_card,East and Southern Africa,1.154219857268135,6
-made_digital_payment,East and Southern Africa,61.038095654722,6
-online_digital_payment,East and Southern Africa,4.2894913367586796,6
-bills_online,East and Southern Africa,23.5576020308664,6
-wages,East and Southern Africa,27.3427277715186,6
-distrust_digital,East and Southern Africa,2.1630238672433,6
-phone,East and Southern Africa,78.72203994504305,6
-smartphone,East and Southern Africa,28.43834223378215,6
-bank_account,North Africa,36.51361197211255,4
-merchant_payment,North Africa,6.11747748448472,4
-cash_on_delivery,North Africa,3.9589973637624247,4
-wages_into_account,North Africa,8.7833811905176,3
-cash_habit,North Africa,24.3781161725468,3
-cash_only_merchant,North Africa,5.84692056774111,3
-scam_paid,North Africa,0.265257734322653,3
-unbanked,North Africa,59.5210385818597,4
-activation_gap,North Africa,33.87143724444145,4
-wage_gap,North Africa,11.78146467721963,3
-credit_gap,North Africa,24.853314877683662,4
-digital_payment_change,North Africa,-1.1616252038047499,4
-digital_account,West and Central Africa,56.2458144859644,5
-phone_locked,West and Central Africa,44.3412980569577,5
-wallet_card_gap,West and Central Africa,46.3904782931244,5
-cod_share,West and Central Africa,51.56662714089567,5
-merchant_payment_change,West and Central Africa,12.399251727249998,5
-scam_paid,CIS and Eastern Europe,0.190991561990593,1
-debit_card,Gulf,73.2731424365617,4
-credit_card,Gulf,28.4844280204553,2
-digital_payment,Gulf,76.16828144159601,2
-instore_card_phone,Gulf,60.6658934743239,1
-account_change,Gulf,4.52020499854649,1
-bank_account,Levant and Iraq,28.2661962517236,3
-merchant_payment,Levant and Iraq,10.5327302376035,3
-cash_on_delivery,Levant and Iraq,7.67559028740356,3
-wages_into_account,Levant and Iraq,10.6043819670042,3
-cash_habit,Levant and Iraq,9.56592979366273,3
-cash_only_merchant,Levant and Iraq,3.05742117378892,3
-scam_paid,Levant and Iraq,1.06498578258635,3
-unbanked,Levant and Iraq,69.8389482220487,3
-activation_gap,Levant and Iraq,19.628321540347798,3
-wage_gap,Levant and Iraq,20.343797833796202,3
-credit_gap,Levant and Iraq,13.699188035913899,3
-digital_payment_change,Levant and Iraq,6.2380194611004,3
-account,Pakistan,27.2960071761925,1
-mobile_money,Pakistan,18.3578643242878,1
-used_credit_card,Pakistan,0.58869609661528,1
-made_digital_payment,Pakistan,20.2301819220828,1
-online_digital_payment,Pakistan,2.45398840257612,1
-bills_online,Pakistan,9.76592292559951,1
-wages,Pakistan,28.3072926527173,1
-distrust_digital,Pakistan,1.51015066249119,1
-phone,Pakistan,62.9352500876856,1
-smartphone,Pakistan,32.4120796549551,1
-credit_card,CEMEA panel,4.86595486961222,26
-digital_payment,CEMEA panel,58.3869345465767,26
-cash_habit,CEMEA panel,24.17261520619925,22
-cash_only_merchant,CEMEA panel,5.62285531688268,22
-cash_cheaper,CEMEA panel,0.787389818343746,22
-distrust_digital,CEMEA panel,1.537410190744745,22
-smartphone,CEMEA panel,67.0429330527204,27
-merchant_payment_change,CEMEA panel,3.90471609575065,24
-scam_paid,CEMEA panel,1.95851660085797,19
 account,CEMEA panel,67.98188800456765,28
+account_change,CEMEA panel,6.805335832964694,25
+activation_gap,CEMEA panel,34.201129121773995,25
+bank_account,CEMEA panel,43.94448804567635,28
+bills_online,CEMEA panel,16.0386803270202,26
+cash_cheaper,CEMEA panel,0.787389818343746,22
+cash_habit,CEMEA panel,24.17261520619925,22
+cash_on_delivery,CEMEA panel,3.715534855516755,26
+cash_only_merchant,CEMEA panel,5.62285531688268,22
+cod_share,CEMEA panel,43.95415858059068,25
+credit_card,CEMEA panel,4.86595486961222,26
+credit_gap,CEMEA panel,23.144215898326294,26
+debit_card,CEMEA panel,28.589438429476,28
 digital_account,CEMEA panel,55.0354144978825,25
+digital_payment,CEMEA panel,58.3869345465767,26
+digital_payment_change,CEMEA panel,7.095744775138499,25
+distrust_digital,CEMEA panel,1.537410190744745,22
+instore_card_phone,CEMEA panel,17.9766202780671,25
 made_digital_payment,CEMEA panel,47.6126708949973,23
-wallet_card_gap,CEMEA panel,-9.384721080606301,21
 merchant_payment,CEMEA panel,19.1966389039812,25
+merchant_payment_change,CEMEA panel,3.90471609575065,24
+mobile_money,CEMEA panel,32.7907521346508,21
+online_digital_payment,CEMEA panel,4.797443098855725,26
+phone,CEMEA panel,89.1916148401899,27
+phone_locked,CEMEA panel,46.8758673697181,19
+scam_contact,CEMEA panel,12.3654567776563,19
+scam_paid,CEMEA panel,1.95851660085797,19
+smartphone,CEMEA panel,67.0429330527204,27
+unbanked,CEMEA panel,32.01811199543235,28
+used_credit_card,CEMEA panel,3.49245014108726,26
+wage_gap,CEMEA panel,10.93121405786802,23
 wages,CEMEA panel,29.3114263246662,23
 wages_into_account,CEMEA panel,15.631105833467,23
-phone,CEMEA panel,89.1916148401899,27
-activation_gap,CEMEA panel,34.201129121773995,25
-cod_share,CEMEA panel,43.95415858059068,25
-phone_locked,CEMEA panel,46.8758673697181,19
-bank_account,CEMEA panel,43.94448804567635,28
-mobile_money,CEMEA panel,32.7907521346508,21
-debit_card,CEMEA panel,28.589438429476,28
-used_credit_card,CEMEA panel,3.49245014108726,26
-instore_card_phone,CEMEA panel,17.9766202780671,25
-online_digital_payment,CEMEA panel,4.797443098855725,26
-cash_on_delivery,CEMEA panel,3.715534855516755,26
-bills_online,CEMEA panel,16.0386803270202,26
-unbanked,CEMEA panel,32.01811199543235,28
-wage_gap,CEMEA panel,10.93121405786802,23
-credit_gap,CEMEA panel,23.144215898326294,26
-account_change,CEMEA panel,6.805335832964694,25
-digital_payment_change,CEMEA panel,7.095744775138499,25
-scam_contact,CEMEA panel,12.3654567776563,19
+wallet_card_gap,CEMEA panel,-9.384721080606301,21
+account,CIS and Eastern Europe,83.2544458500274,5
+account_change,CIS and Eastern Europe,5.940180226779191,5
+activation_gap,CIS and Eastern Europe,21.5718408576291,5
+bank_account,CIS and Eastern Europe,83.2544458500274,5
+bills_online,CIS and Eastern Europe,35.3985081748754,5
+cash_cheaper,CIS and Eastern Europe,0.19333726634993498,4
+cash_habit,CIS and Eastern Europe,16.56587294189965,4
+cash_on_delivery,CIS and Eastern Europe,9.66178158117717,5
+cash_only_merchant,CIS and Eastern Europe,1.023566369720667,4
+cod_share,CIS and Eastern Europe,36.14804297335665,5
+credit_card,CIS and Eastern Europe,24.2905796677352,5
+credit_gap,CIS and Eastern Europe,45.79832985177913,5
+debit_card,CIS and Eastern Europe,67.7416494498694,5
+digital_account,CIS and Eastern Europe,60.7697129671636,5
+digital_payment,CIS and Eastern Europe,77.04588083377,5
+digital_payment_change,CIS and Eastern Europe,7.095744775138499,5
+distrust_digital,CIS and Eastern Europe,0.9438345819144265,4
+instore_card_phone,CIS and Eastern Europe,52.9674070123395,5
+made_digital_payment,CIS and Eastern Europe,48.4128211845968,4
+merchant_payment,CIS and Eastern Europe,53.7800118219304,5
+merchant_payment_change,CIS and Eastern Europe,12.789263185724408,5
+mobile_money,CIS and Eastern Europe,48.8575255414164,1
+online_digital_payment,CIS and Eastern Europe,17.2684720648105,5
+phone,CIS and Eastern Europe,93.3577213993211,5
+phone_locked,CIS and Eastern Europe,46.8758673697181,1
+scam_contact,CIS and Eastern Europe,3.68033964447765,1
+scam_paid,CIS and Eastern Europe,0.190991561990593,1
+smartphone,CIS and Eastern Europe,81.1202756743605,5
+unbanked,CIS and Eastern Europe,16.745554149972605,5
+used_credit_card,CIS and Eastern Europe,17.8417296530662,5
+wage_gap,CIS and Eastern Europe,8.027788341818951,4
+wages,CIS and Eastern Europe,45.20166512066875,4
+wages_into_account,CIS and Eastern Europe,39.34255072262785,4
+wallet_card_gap,CIS and Eastern Europe,-18.884123908453,1
+account,East and Southern Africa,72.7649001577937,6
+account_change,East and Southern Africa,7.1537776144473995,6
+activation_gap,East and Southern Africa,48.21260232899064,6
+bank_account,East and Southern Africa,35.8005840091179,6
+bills_online,East and Southern Africa,23.5576020308664,6
+cash_cheaper,East and Southern Africa,2.530141059960335,6
+cash_habit,East and Southern Africa,35.245578584751556,6
+cash_on_delivery,East and Southern Africa,2.387315207806345,6
+cash_only_merchant,East and Southern Africa,5.581032054342556,6
+cod_share,East and Southern Africa,34.370384112891706,6
+credit_card,East and Southern Africa,2.1585896650509753,6
+credit_gap,East and Southern Africa,12.819491762611733,6
+debit_card,East and Southern Africa,13.4435514483621,6
+digital_account,East and Southern Africa,68.6546028175739,6
+digital_payment,East and Southern Africa,68.9070077408658,6
+digital_payment_change,East and Southern Africa,7.4928885515595525,6
+distrust_digital,East and Southern Africa,2.1630238672433,6
+instore_card_phone,East and Southern Africa,14.202623618682349,6
+made_digital_payment,East and Southern Africa,61.038095654722,6
+merchant_payment,East and Southern Africa,15.43382364033365,6
+merchant_payment_change,East and Southern Africa,2.3613058694930444,6
+mobile_money,East and Southern Africa,60.2961395740664,6
+online_digital_payment,East and Southern Africa,4.2894913367586796,6
+phone,East and Southern Africa,78.72203994504305,6
+phone_locked,East and Southern Africa,41.39109556257485,6
+scam_contact,East and Southern Africa,40.9431535168087,6
+scam_paid,East and Southern Africa,2.56370115478177,6
+smartphone,East and Southern Africa,28.43834223378215,6
+unbanked,East and Southern Africa,27.235099842206303,6
+used_credit_card,East and Southern Africa,1.154219857268135,6
+wage_gap,East and Southern Africa,7.290034688107552,6
+wages,East and Southern Africa,27.3427277715186,6
+wages_into_account,East and Southern Africa,15.52574838270635,6
+wallet_card_gap,East and Southern Africa,47.7267833005515,6
+account,Gulf,80.58150191406949,4
+account_change,Gulf,4.52020499854649,1
+activation_gap,Gulf,14.680629121033888,1
+bank_account,Gulf,80.1379428151382,4
+bills_online,Gulf,34.3645114895234,2
+cash_on_delivery,Gulf,5.6922848965923,2
+cod_share,Gulf,20.269994800243715,1
+credit_card,Gulf,28.4844280204553,2
+credit_gap,Gulf,43.9107937366274,2
+debit_card,Gulf,73.2731424365617,4
+digital_account,Gulf,74.6341388651363,1
+digital_payment,Gulf,76.16828144159601,2
+digital_payment_change,Gulf,2.270055227600693,1
+instore_card_phone,Gulf,60.6658934743239,1
+made_digital_payment,Gulf,74.7570463451201,1
+merchant_payment,Gulf,64.1603226021606,1
+mobile_money,Gulf,24.879558703341154,2
+online_digital_payment,Gulf,22.39003556124945,2
+phone,Gulf,97.7107302911972,3
+smartphone,Gulf,93.7962047840081,3
+unbanked,Gulf,19.4184980859305,4
+used_credit_card,Gulf,22.73218714143285,2
+wage_gap,Gulf,15.5192018994338,1
+wages,Gulf,31.2484346679421,1
+wages_into_account,Gulf,15.7292327685083,1
+wallet_card_gap,Gulf,-47.51566305374155,2
+account,Levant and Iraq,30.1610517779513,3
+account_change,Levant and Iraq,2.3407597594090994,3
+activation_gap,Levant and Iraq,19.628321540347798,3
+bank_account,Levant and Iraq,28.2661962517236,3
+bills_online,Levant and Iraq,6.44152497217569,3
+cash_cheaper,Levant and Iraq,0.356594370363807,3
+cash_habit,Levant and Iraq,9.56592979366273,3
+cash_on_delivery,Levant and Iraq,7.67559028740356,3
+cash_only_merchant,Levant and Iraq,3.05742117378892,3
+cod_share,Levant and Iraq,60.89598219947841,3
+credit_card,Levant and Iraq,6.75801986165761,3
+credit_gap,Levant and Iraq,13.699188035913899,3
+debit_card,Levant and Iraq,23.815202158749,3
+digital_account,Levant and Iraq,19.3909089776292,3
+digital_payment,Levant and Iraq,24.9791766774297,3
+digital_payment_change,Levant and Iraq,6.2380194611004,3
+distrust_digital,Levant and Iraq,1.15892815374658,3
+instore_card_phone,Levant and Iraq,9.07621908023377,3
+made_digital_payment,Levant and Iraq,16.8986510703785,3
+merchant_payment,Levant and Iraq,10.5327302376035,3
+merchant_payment_change,Levant and Iraq,1.28452384906875,3
+mobile_money,Levant and Iraq,11.8649862957934,3
+online_digital_payment,Levant and Iraq,4.0143598385368,3
+phone,Levant and Iraq,91.4663609307684,3
+phone_locked,Levant and Iraq,67.1035437542522,3
+scam_contact,Levant and Iraq,8.0125876454895,3
+scam_paid,Levant and Iraq,1.06498578258635,3
+smartphone,Levant and Iraq,73.1928124585995,3
+unbanked,Levant and Iraq,69.8389482220487,3
+used_credit_card,Levant and Iraq,5.22087255953535,3
+wage_gap,Levant and Iraq,20.343797833796202,3
+wages,Levant and Iraq,30.9481798008004,3
+wages_into_account,Levant and Iraq,10.6043819670042,3
+wallet_card_gap,Levant and Iraq,-10.65726137979997,3
+account,North Africa,40.4789614181403,4
+account_change,North Africa,0.5023722148554945,4
+activation_gap,North Africa,33.87143724444145,4
+bank_account,North Africa,36.51361197211255,4
+bills_online,North Africa,3.1263802707628647,4
+cash_cheaper,North Africa,0.190466879215959,3
+cash_habit,North Africa,24.3781161725468,3
+cash_on_delivery,North Africa,3.9589973637624247,4
+cash_only_merchant,North Africa,5.84692056774111,3
+cod_share,North Africa,54.94675886701083,4
+credit_card,North Africa,3.906719569162075,4
+credit_gap,North Africa,24.853314877683662,4
+debit_card,North Africa,26.463529425666103,4
+digital_account,North Africa,14.24770604563815,4
+digital_payment,North Africa,27.8364948034084,4
+digital_payment_change,North Africa,-1.1616252038047499,4
+distrust_digital,North Africa,1.20671027479831,3
+instore_card_phone,North Africa,5.2091997603659355,4
+made_digital_payment,North Africa,10.7893381286942,3
+merchant_payment,North Africa,6.11747748448472,4
+merchant_payment_change,North Africa,0.6324561447047348,4
+mobile_money,North Africa,5.87569734038546,3
+online_digital_payment,North Africa,2.93441235829036,4
+phone,North Africa,92.9898943531003,4
+phone_locked,North Africa,55.2122969552347,3
+scam_contact,North Africa,6.92658374193347,3
+scam_paid,North Africa,0.265257734322653,3
+smartphone,North Africa,66.99570205957696,4
+unbanked,North Africa,59.5210385818597,4
+used_credit_card,North Africa,2.266517890084045,4
+wage_gap,North Africa,11.78146467721963,3
+wages,North Africa,26.8708041368911,3
+wages_into_account,North Africa,8.7833811905176,3
+wallet_card_gap,North Africa,-21.35454165669864,3
+account,Pakistan,27.2960071761925,1
+account_change,Pakistan,6.3153760445411,1
+activation_gap,Pakistan,23.02890899464447,1
+bank_account,Pakistan,18.2812619629943,1
+bills_online,Pakistan,9.76592292559951,1
+cash_cheaper,Pakistan,0.690257668379639,1
+cash_habit,Pakistan,12.3640939443845,1
+cash_on_delivery,Pakistan,1.43927543335063,1
+cash_only_merchant,Pakistan,9.33476066651703,1
+cod_share,Pakistan,36.96835082351992,1
+credit_card,Pakistan,1.63448090314382,1
+credit_gap,Pakistan,8.924496501984581,1
+debit_card,Pakistan,10.5589774051284,1
+digital_account,Pakistan,19.848369637878,1
+digital_payment,Pakistan,24.6417987562611,1
+digital_payment_change,Pakistan,7.018471556488798,1
+distrust_digital,Pakistan,1.51015066249119,1
+instore_card_phone,Pakistan,3.30250247091416,1
+made_digital_payment,Pakistan,20.2301819220828,1
+merchant_payment,Pakistan,4.26709818154803,1
+merchant_payment_change,Pakistan,3.19308263503782,1
+mobile_money,Pakistan,18.3578643242878,1
+online_digital_payment,Pakistan,2.45398840257612,1
+phone,Pakistan,62.9352500876856,1
+phone_locked,Pakistan,29.217729741789,1
+scam_contact,Pakistan,11.814625012777,1
+scam_paid,Pakistan,1.25646443748467,1
+smartphone,Pakistan,32.4120796549551,1
+unbanked,Pakistan,72.7039928238075,1
+used_credit_card,Pakistan,0.58869609661528,1
+wage_gap,Pakistan,18.82577744522992,1
+wages,Pakistan,28.3072926527173,1
+wages_into_account,Pakistan,9.48151520748738,1
+wallet_card_gap,Pakistan,7.798886919159399,1
+account,West and Central Africa,63.2613514491542,5
+account_change,West and Central Africa,13.012630451794891,5
+activation_gap,West and Central Africa,40.5659928439776,5
+bank_account,West and Central Africa,38.7411033756908,5
+bills_online,West and Central Africa,16.2251430437362,5
+cash_cheaper,West and Central Africa,1.67685120567339,5
+cash_habit,West and Central Africa,35.6375884306652,5
+cash_on_delivery,West and Central Africa,4.53549372631265,5
+cash_only_merchant,West and Central Africa,6.52736533071191,5
+cod_share,West and Central Africa,51.56662714089567,5
+credit_card,West and Central Africa,3.2263225181904,5
+credit_gap,West and Central Africa,10.35579018118062,5
+debit_card,West and Central Africa,14.7780628900668,5
+digital_account,West and Central Africa,56.2458144859644,5
+digital_payment,West and Central Africa,59.6364668384663,5
+digital_payment_change,West and Central Africa,14.797676531277205,5
+distrust_digital,West and Central Africa,3.35500614260201,5
+instore_card_phone,West and Central Africa,23.7052315294326,5
+made_digital_payment,West and Central Africa,56.4561863830592,5
+merchant_payment,West and Central Africa,27.2660123933136,5
+merchant_payment_change,West and Central Africa,12.399251727249998,5
+mobile_money,West and Central Africa,55.0654518411428,5
+online_digital_payment,West and Central Africa,4.96166249696738,5
+phone,West and Central Africa,87.3129337031369,5
+phone_locked,West and Central Africa,44.3412980569577,5
+scam_contact,West and Central Africa,23.4896177471187,5
+scam_paid,West and Central Africa,2.17135225068774,5
+smartphone,West and Central Africa,45.7115531108595,5
+unbanked,West and Central Africa,36.7386485508458,5
+used_credit_card,West and Central Africa,1.88242972291239,5
+wage_gap,West and Central Africa,7.8436083532556005,5
+wages,West and Central Africa,26.8380174613164,5
+wages_into_account,West and Central Africa,19.560816168112,5
+wallet_card_gap,West and Central Africa,46.3904782931244,5
 headroom_score,CIS and Eastern Europe,33.0,4
 headroom_score,East and Southern Africa,59.5,6
 headroom_score,Gulf,,0

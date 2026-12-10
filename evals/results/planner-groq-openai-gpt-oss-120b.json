@@ -6,20 +6,9 @@
  "correct": 41,
  "valid": 41,
  "refused_correctly": 4,
- "out_of_scope_total": 6,
+ "out_of_scope_total": 4,
  "false_refusals": 0,
- "misses": [
-  {
-   "id": "O05",
-   "q": "What are interchange fees in the UAE?",
-   "why": "invalid plan: Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kx8nrprcerb8r6rdtk71pxhy` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199091, Re"
-  },
-  {
-   "id": "O06",
-   "q": "Who is the CEO of Visa?",
-   "why": "invalid plan: Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kx8nrprcerb8r6rdtk71pxhy` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198760, Re"
-  }
- ],
+ "misses": [],
  "rows": [
   {
    "id": "L01",
@@ -816,10 +805,8 @@
    "expect": {
     "intent": "out_of_scope"
    },
-   "got": null,
-   "valid": false,
-   "match": false,
-   "why": "invalid plan: Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kx8nrprcerb8r6rdtk71pxhy` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199091, Re"
+   "skipped": true,
+   "why": "Groq's free daily token limit ran out"
   },
   {
    "id": "O06",
@@ -827,10 +814,24 @@
    "expect": {
     "intent": "out_of_scope"
    },
-   "got": null,
-   "valid": false,
-   "match": false,
-   "why": "invalid plan: Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kx8nrprcerb8r6rdtk71pxhy` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198760, Re"
+   "skipped": true,
+   "why": "Groq's free daily token limit ran out"
+  }
+ ],
+ "planner": "groq",
+ "run": 41,
+ "skipped": 2,
+ "out_of_scope_not_run": 2,
+ "not_run": [
+  {
+   "id": "O05",
+   "q": "What are interchange fees in the UAE?",
+   "why": "Groq's free daily token limit ran out"
+  },
+  {
+   "id": "O06",
+   "q": "Who is the CEO of Visa?",
+   "why": "Groq's free daily token limit ran out"
   }
  ]
 }
