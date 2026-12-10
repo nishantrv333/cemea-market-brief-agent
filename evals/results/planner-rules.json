@@ -1,7 +1,7 @@
 {
  "name": "rule-based planner",
  "kind": "planner",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "n": 43,
  "correct": 38,
  "valid": 43,

@@ -25,6 +25,7 @@ const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] :
 const planner = opt("--planner", "rules");
 const model = opt("--model", "openai/gpt-oss-120b");
 const baseline = args.includes("--baseline");
+if ((planner === "groq" || baseline) && !process.env.GROQ_API_KEY) { console.error("Set GROQ_API_KEY first (see evals/README.md)."); process.exit(1); }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function samePlan(expect, got) {
@@ -53,15 +54,31 @@ async function getPlan(q) {
   throw new Error("unknown planner " + planner);
 }
 
+// Groq's free tier has per-minute limits. On a rate limit, wait as long as Groq asks (or 20s) and try again, up to 8 times.
+async function withRetry(fn, label = "") {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fn();
+    } catch (e) {
+      const msg = String(e.message || e);
+      if (!/429|rate|502|503/i.test(msg) || attempt >= 8) throw e;
+      const m = msg.match(/try again in ([\d.]+)(ms|s)/i);
+      const wait = m ? Math.ceil(parseFloat(m[1]) * (m[2].toLowerCase() === "ms" ? 1 : 1000)) + 1000 : 20000;
+      console.log(`  rate limited${label ? " (" + label + ")" : ""}, waiting ${Math.round(wait / 1000)}s`);
+      await sleep(wait);
+    }
+  }
+}
+
 async function runPlanner() {
   const rows = [];
   for (const item of questions) {
     let raw = null, err = null;
-    try { raw = await getPlan(item.q); } catch (e) { err = e.message; }
+    try { raw = await withRetry(() => getPlan(item.q), item.id); } catch (e) { err = e.message; }
     const v = raw ? Agent.validatePlan(raw, D) : { ok: false, error: err };
     const [match, why] = v.ok ? samePlan(item.expect, v.plan) : [false, "invalid plan: " + v.error];
     rows.push({ id: item.id, q: item.q, expect: item.expect, got: v.ok ? v.plan : raw, valid: v.ok, match, why });
-    if (planner !== "rules") await sleep(400);
+    if (planner !== "rules") await sleep(2500);
   }
   const n = rows.length, ok = rows.filter((r) => r.match).length, valid = rows.filter((r) => r.valid).length;
   const oos = rows.filter((r) => r.expect.intent === "out_of_scope");
@@ -86,17 +103,21 @@ async function runBaseline() {
     try {
       const body = { model, temperature: 0, max_completion_tokens: 800, messages: [{ role: "user", content: prompt }] };
       if (model.startsWith("openai/gpt-oss")) body.reasoning_effort = "low";
-      const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-        method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.GROQ_API_KEY}` }, body: JSON.stringify(body),
-      });
-      reply = (await res.json()).choices[0].message.content || "";
+      const call = async () => {
+        const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+          method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.GROQ_API_KEY}` }, body: JSON.stringify(body),
+        });
+        if (!res.ok) throw new Error(`Groq ${res.status}: ${(await res.text()).slice(0, 200)}`);
+        return (await res.json()).choices[0].message.content || "";
+      };
+      reply = await withRetry(call, item.id);
     } catch (e) { err = e.message; }
     const m = reply.match(/-?\d+(?:\.\d+)?/);
     const said = /unknown/i.test(reply) || !m ? null : parseFloat(m[0]);
     const verdict = truth === null ? (said === null ? "correctly unknown" : "invented (no figure exists)")
       : said === null ? "abstained" : Math.abs(said - truth) <= 2 ? "correct (within 2 points)" : "wrong";
     rows.push({ id: item.id, q: item.q, truth, said, reply: reply.slice(0, 80), verdict, err });
-    await sleep(400);
+    await sleep(2500);
   }
   const count = (v) => rows.filter((r) => r.verdict.startsWith(v)).length;
   return {
@@ -129,6 +150,20 @@ function writeReport() {
     lines.push("");
   }
   fs.writeFileSync(path.join(here, "RESULTS.md"), lines.join("\n"));
+
+  // Keep the README's results table in step with the latest runs.
+  const readme = path.join(root, "README.md");
+  const txt = fs.readFileSync(readme, "utf8");
+  const a = txt.indexOf("<!-- EVALS:START -->"), b = txt.indexOf("<!-- EVALS:END -->");
+  if (a >= 0 && b > a) {
+    const t = ["| Planner | Right plan | Traps refused | Real questions wrongly refused |", "|---|---|---|---|"];
+    for (const r of planners) t.push(`| ${r.name[0].toUpperCase() + r.name.slice(1)} | ${r.correct}/${r.n} (${Math.round((100 * r.correct) / r.n)}%) | ${r.refused_correctly}/${r.out_of_scope_total} | ${r.false_refusals} |`);
+    if (base.length) {
+      t.push("", "| Plain chatbot, no data | Correct figure (within 2 points) | Wrong or invented | Said unknown |", "|---|---|---|---|");
+      for (const r of base) t.push(`| ${r.name[0].toUpperCase() + r.name.slice(1)} | ${r.correct}/${r.n} | ${r.wrong}/${r.n} | ${r.abstained}/${r.n} |`);
+    }
+    fs.writeFileSync(readme, txt.slice(0, a) + "<!-- EVALS:START -->\n" + t.join("\n") + "\n" + txt.slice(b));
+  }
 }
 
 const out = baseline ? await runBaseline() : await runPlanner();

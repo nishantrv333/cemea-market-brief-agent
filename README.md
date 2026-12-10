@@ -53,11 +53,13 @@ question ──► planner (LLM via Cloudflare Worker, or rule-based fallback) �
 
 `evals/questions.json` has 43 questions: lookups, rankings, comparisons, briefs, region figures and six traps (revenue, competitors, a forecast, fees, prompt injection, trivia). The eval runner scores whether each question became the right plan. A baseline asks a plain chatbot the same lookup questions with no data, to show how often it states a figure that is wrong.
 
+<!-- EVALS:START -->
 | Planner | Right plan | Traps refused | Real questions wrongly refused |
 |---|---|---|---|
-| Rule-based fallback | 38/43 (88%) | 6/6 | 1 |
-| LLM planner (openai/gpt-oss-120b) | run `--planner groq` | | |
-| Plain chatbot, no data (baseline) | run `--baseline` | | |
+| Rule-based planner | 38/43 (88%) | 6/6 | 1 |
+<!-- EVALS:END -->
+
+The AI planner's score and the plain-chatbot baseline are added to this table automatically by the "Run AI evals" GitHub Action (Actions tab → Run AI evals → Run workflow).
 
 The rule-based misses are the reason the LLM planner exists: demonyms ("Nigerians"), loose paraphrases ("where do merchants only take cash?"). Full results and misses are in [evals/RESULTS.md](evals/RESULTS.md); how to run them is in [evals/README.md](evals/README.md).
 
@@ -84,12 +86,13 @@ node evals/run_evals.mjs          # planner evals (rule-based; no key needed)
 open docs/index.html              # or serve the docs/ folder
 ```
 
-Turn on the AI planner (free tiers are enough):
+Turn on the AI planner (free tiers are enough, no Terminal needed):
 
 1. Get a Groq API key at console.groq.com.
-2. Deploy the worker: `cd agent && npx wrangler deploy`, then `npx wrangler secret put GROQ_API_KEY`.
-3. Paste the worker URL into `docs/config.js`. The chip at the top of the page turns green.
+2. In the Cloudflare dashboard, create a Worker and paste in `agent/worker-dashboard.js` (one file holding the worker, the prompt and the catalogue). Add the secret `GROQ_API_KEY` and the text variable `ALLOWED_ORIGINS` = `https://nishantrv333.github.io`. With Node installed, `cd agent && npx wrangler deploy` does the same from `wrangler.toml`.
+3. Paste the worker URL into `docs/config.js`. The status line on the Ask tab turns green.
 4. Publish: in the repo settings, under Pages, deploy from the `main` branch, folder `/docs`.
+5. Add `GROQ_API_KEY` as a GitHub Actions secret and run the "Run AI evals" workflow to score the AI planner.
 
 ## Repo map
 
@@ -101,7 +104,7 @@ Turn on the AI planner (free tiers are enough):
 | `pipeline/` | `build.py` (entry point), `sql/` models, `checks.py`, `briefs.py`, `metrics.py` (the allow-list), `fetch_findex.py` |
 | `site/` | Page source: template, CSS, charts, app, `agent-core.js` (plan validation and execution) |
 | `docs/` | The built site served by GitHub Pages |
-| `agent/` | Cloudflare Worker, the planner prompt (shared with the evals) and the catalogue it is allowed to use |
+| `agent/` | Cloudflare Worker, the planner prompt (shared with the evals), the catalogue it may use, and `worker-dashboard.js` (all three in one file for pasting into Cloudflare) |
 | `evals/` | Question set, runner and results |
 | `pod/` | Discovery, build-or-configure, governance, user testing, outcomes and handover |
 

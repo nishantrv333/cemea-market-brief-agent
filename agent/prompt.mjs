@@ -80,11 +80,17 @@ export async function planWithGroq(question, catalog, { apiKey, model, fetchImpl
     ],
   };
   if (model.startsWith("openai/gpt-oss")) body.reasoning_effort = "low";
-  const res = await fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
+  const call = (b) => fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify(body),
+    body: JSON.stringify(b),
   });
+  let res = await call(body);
+  if (res.status === 400) {
+    // Some models reject JSON mode on a given reply; ask once more without it and parse the text.
+    const { response_format, ...plain } = body;
+    res = await call(plain);
+  }
   if (!res.ok) throw new Error(`Groq ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const data = await res.json();
   return { plan: parsePlan(data.choices[0].message.content || ""), model, usage: data.usage };

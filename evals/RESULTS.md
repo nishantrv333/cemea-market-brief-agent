@@ -6,7 +6,7 @@
 
 | Planner | Date | Right plan | Valid JSON plan | Traps refused | Real questions refused |
 |---|---|---|---|---|---|
-| rule-based planner | 2026-12-09 | 38/43 (88%) | 43/43 | 6/6 | 1 |
+| rule-based planner | 2026-12-10 | 38/43 (88%) | 43/43 | 6/6 | 1 |
 
 When the plan is right, the numbers are right by construction: code reads them from the data. A wrong plan can only produce a wrong *selection* (for example the wrong metric), never an invented figure.
 
